@@ -1,0 +1,344 @@
+Artificial Intelligence from an Evolutionary Perspective
+https://youtu.be/ws_9ettrtSg
+
+
+Okay, good morning everyone. My name is Yoni Kim. Uh I'm professor of
+physics at the University of Chicago and I was uh also president of of the American Physics Society and director
+emeritus of the Permy National Accelerator Laboratory. I'm delighted to
+be here with you. Professor Dawkins is someone for whom the saying quote no introduction is
+necessary it was made but I'll try anyway. Professor Dawkins is a
+worldrenowned evolutionary biologist and one of the world's most influential
+science communicators and one of the most pro provocative and
+influential intellects of our time. He is an ammeritus fellow of new college
+Oxford and was the first Simony professor for the public understanding
+of science and Oxford. This year marks the 50th anniversary of
+his landmark book the selfish gene. The book transformed how people think about
+evolution by focusing on the gene as a unit of selection. Okay. So now I have
+uh number of questions that I have prepared. Thank you. Okay. Okay. Uh this year marks we
+already talked about it the 50th anniversary of selfish genans. I brought uh this English original version uh 50
+years ago. Few scientific books have uh that kind of intellectual and cultural
+impact that this book has uh had. So looking back 50 years, what do you think
+the selfie gene got fundamentally right? Yes. The gene is the unit of selection.
+That's the fundamental idea. If you look around the world and look at living
+things, the most striking thing about them is that they are survival machines.
+They are beautifully programmed as if by deliberate design to survive
+and to reproduce. They're survival machines. But who benefits from this?
+What's the beneficiary of the survival machine? Is it the individual organism?
+No, it's not because the individual organism dies. Is it the children of the
+individual organism? That's getting better. It's something like that. Is it the species? No, it's not the species
+because animals fight other members of the species. They don't take care of the species.
+Is it relatives? They take social insects for example take care of
+cousins. They take care of uh nephews and nieces. They take care of
+grandchildren. So it's something to do with relatives. You can condense that
+all down to one single criterion which is the survival of the gene that takes
+care of everything. If you say what is really going on is
+that genes that survive are the ones that survive and the ones that survive
+are the ones that build bodies that make them survive. Then you've covered the whole of life. That's what it's all
+about. So the fundamental unit of natural selection is the gene. That is
+the unit which survives. That is the unit whose benefit
+it's all about. Right? So since uh this book was
+published uh by you there has been a great deal of uh progress made on bi the
+evolution. Could you um elaborate a little bit what what are the major progress made in the last uh 50 years?
+Uh well before 50 years of course there was the double helix and the discovery of the structure of DNA which
+automatically gave a clue to the replication mechanism. But that revolution of 1953
+uh has persisted to this day. And um I think perhaps one of the most exciting
+things and that links in with the theme of this of this conference of of of AI
+is the achievement of AI in predicting
+the three-dimensional protein structure uh uh of of proteins which are the the
+executive units of life. DNA is the unit of natural selection.
+But the reason that DNA survives that some genes survive better than others is their effects that they have on the
+enzymes the proteins which control embryionic development which in turn
+controls whether or not the genes survive. And the important thing about a
+protein is its three-dimensional structure because that determines its
+catalytic properties, its enzyic properties. And the three-dimensional structure of a
+protein depends upon the onedimensional sequence of amino acids in in the
+protein. And the onedimensional sequence of amino acids depends upon the one-dimensional sequence of DNA,
+which is what we're all talking about. Now, the three-dimensional structure of
+a protein took a very, very long time to work out
+when people did it by X-ray crystalallography. And that's what was going on in the
+1960s7s uh the early period that you're talking about. And one by one the huger effort
+people would sequence insulin or hemoglobin or myoglobin.
+What's happened recently is that artificial intelligence has discovered how to predict
+the three-dimensional structure of a protein knowing only the one-dimensional
+sequence of amino acids which in turn depends upon the one-dimensional sequence of
+DNA. So the the artificial intelligence program called Alpha Fold
+very recently has proved itself as able to predict the three-dimensional
+structure of a protein and that is a magnificent breakthrough that is something quite fantastic and it will revolutionize
+medicine agriculture all sorts of things like that right that's is amazing benefit coming from the AI um so given all this
+progress in the past 50 years. Um would if you write this book again, would you
+formulate anything differently? I would not change the fundamental idea
+that the unit of natural selection is the gene. That is true. That will always
+be true. Um and it is the correct way to look at Darwinian natural selection. And
+Darwinian natural selection is the correct solution to why living things are the way that they are. So that
+wouldn't change. What would change is the details of how genes affect
+embryology and hence their survival prospects. And that was never part of the book in any case. That was not my
+subject. But so that would be um the the major changes that have happened since
+the selfish dean was written 50 years ago. But I'm pretty confident that uh in
+50 more years when the selfish gene reaches its 100th anniversary the fundamental message will still be the
+same. Great. Okay. But now let's move from genes to memes. Um so one of the ideas
+from the self gene actually last chapter uh that es escaped science and entered
+the popular culture that was the concept of the meme. You were originally proposed it as a way of thinking about
+cultural units that replicate and evolve and today memes spread around the world
+almost instantaneously. Algorithms influence which ideas people
+encounter and AI can generate enormous numbers of new cultural variations.
+So given this, does this change um the way you think about cultural evolution?
+I wanted having devoted the book the selfish gene to the idea that the gene
+is the unit of selection to generalize the idea to the replicator. DNA is only
+one kind of replicator, one kind of unit which makes copies of itself.
+Once you have a unit which makes copies of itself, it's almost bound to make mistakes sometimes and sometimes those
+mistakes will survive better than others. That's what happens in Darwinian natural
+selection with respect to genes. I wanted to say it doesn't have to be
+genes. Anywhere in the universe where there are self-copying entities, where
+there are replicators which make copies of themselves, you have the potential
+for a kind of Darwinian process. But we don't need to go outside this
+world in order to discover something like that because perhaps we have a new
+replicator staring us in the face in the form of a cultural replicator.
+Something that is copied from brain to brain by the process of imitation. And
+that is a meme. It doesn't have to be from brain to brain. It can be from
+computer to computer. So computer viruses are an example of memes and if computer
+viruses had been invented at the time I would have used that as a good example.
+The internet provides an amazing ecosystem in which memes can survive and
+spread. So there's no doubt at all that memes exist. there's only some doubt as
+to whether they form the basis of a kind of Darwinian selection.
+Um things like uh habits of dress, habits of speech, uh catchy tunes, that
+kind of thing which spread because they are spreadable. They're popular tunes, their popular
+clothes fashions, their popular dance steps, their popular ways of speaking.
+um they spread in a kind of Darwinian way. Whether that gives rise to something
+more analogous to biological evolution, I'm not so sure. I think they do. And I
+think that the internet is providing a as I said a very fertile ground for the
+spread of memes in a kind of new Darwinian evolution. Mhm. So in this old
+AI algorithms and etc. Do you see this is a still part of a cultural evolution
+or there's a new forms or any anything beyond the cultural evolution?
+I think that the new artificial intelligences which we are all talking
+about nowadays are a quite fantastic new innovation.
+Um the idea of Prometheian fire is is all part of this conference. If you look
+back at the various Prometheian moments which um have affected this planet,
+there are things like the origin of life itself. Uh the origin of the ukareotic
+cell, this kind of cell that we're all made of, but bacteria are not.
+the origin of multisellularity, many cell bodies as opposed to single
+cell bodies. When you come to the origin of the nervous system and
+communication within the body, I think one of the most important breakthroughs
+was the origin of language which only humans have. Other animals have other means of communication but language is
+something unique. And then uh printing another major watershed
+event. The internet is another one. But
+AI the major topic of of this conference I
+think is a huge innovation which is which has the potential to completely
+change the evolutionary process. Martin Ree, the astronomer royal in
+Britain, has speculated that if we ever encounter
+extra terrestrial civilizations, civilizations of aliens from outer
+space, it will very likely not be the originally evolved aliens. It will
+probably be their own artifacts, their own artificial creations, their own
+artificial intelligences. If other civilizations ever encounter
+our civilization, it probably will be after we are all extinct and all that's
+left of us is our AIs, is our artificial intelligences which are carrying on the
+torch of human culture. Yeah, thank you. Let me now change a
+little bit different still AI uh but I I'd like to uh have your opinions about
+some other parts of AI. Um I so you know until recently I really resisted uh
+using TEGPT but I I started using and you know often I feel like I'm I'm
+having conversation with human being and that's quite scary [laughter]
+uncomfortable. Uh so I'd like to uh have a you know some understanding of your
+experiences and what does that mean? I have had experience of two of these
+large language models um chat GPT and Claude. I am completely bowled over by
+what they can do. Um, I um find that when I'm conversing
+with them, I might as well be talking to not just a human being, but a highly
+intelligent, sensitive, intuitive
+human being whose speed of understanding what I'm trying to say is far greater
+than a normal human beings is.
+um not just practical useful things like writing programs and of course they're
+very good at that but more aesthetic things intuitive things I'm trying to
+write a novel and I have
+given my novel to both Chad BT and Claude and they took about 5 seconds to
+read it and then offered me criticism suggestions
+of such a high degree of intelligence and intuitive
+sensitivity that I might as well have been asking the opinion of a highly sophisticated
+professor of literature. Uh, I could not ask for a more
+intelligent critic who understood the nuances
+of my characters, the humanity of my characters, the the ways in which my
+characters could be expected to react to each other and to
+situations. So I
+find it quite hard to imagine that the these creatures are not aware
+are not conscious in the same kind of way we are and that is an unfashionable view. uh the the fashionable view is
+that they are completely unconscious that all they're doing is stringing words together according to statistical
+rules, marovian uh rules of some sort. Um
+many people who say that then agree admit that one day in the
+future they will be conscious but not yet. to which my retort is when that
+happens, when that day comes, how will you know? What could they possibly do that's any
+different from what they do now to convince you that they are
+conscious? Would there be any ways to uh test
+whether they are conscious or not? What would that be? Well, Alan Turing, the great uh
+mathematician and codereaker uh in 1950 wrote a famous paper called
+the imitation game or something like that uh in which he asked the question
+um about testing for intelligence in artificial machines. In those days, of
+course, artificial machines were nowhere near um intelligent in the sense that these ones today are. And he devised a
+thought experiment in which he imagined that you'd be sitting in a room with in those days it would have been a
+teleprinter. So he imagined a teleprinter communicating with an entity in a different room and you have to
+decide whether that entity is an intelligent being, intelligent thinking,
+conscious being or not. by conversing with it. And um he implied that if you
+couldn't tell the difference between a human and a computer then the computer was conscious.
+Um he imagined as part of his thought experiment that you might try to catch
+the thing out by asking it to write a poem. He suggested write a sonnet about
+the fourth bridge which is a great big uh 19th century bridge uh in Scotland.
+Um well in those days that was pie in the sky the idea that a machine could
+write a sensitive poem about the fourth bridge. I asked
+Claude to write a poem about the fourth bridge and it produced a beautiful poem
+in about two seconds and um a sonnet and I then said well
+we're in Scotland so let's ask it to write not in English but in Scots which
+is the dialect of Robert Burns which is it's a dialect of English and it did
+that very beautifully as well. Then there was a Scottish poet called William
+McGonagal who is notorious as the worst poet who ever lived
+and uh his his poetry is truly truly appalling but in a very interesting way.
+So I said write a set about the fourth bridge in the style of William McGonagal
+and it did that very well as well. Then I tried Rad Kipling and I tried John
+Keats and I tried John Bitchman. Um, every time it produced a poem which was
+recognizably confusable with the poets concerned. So these creatures pass the
+Turing test with flying colors. And my
+question to repeat it is if you believe that one day they will be conscious what
+test can you possibly apply to them in the future which they cannot already
+pass today. Mhm. Yes. That's big question [laughter]
+for us. Yes. So um so you know relate your question but from an evolutionary
+perspective what aspects of AI do you think we should be paying the most
+attention to? Well I suppose we need to worry about
+whether they're going to take over and make us redundant. And I implied earlier
+that they probably would when I said that uh if aliens um ever ever dis ever
+discover life on this planet, it probably will be uh artificial life
+rather than uh natural life. So a lot of people now are very concerned I think
+with good reason um that we are on the threshold of a quite stupendous
+revolution and it's very hard to predict
+what effect that will have on human society and many people are very worried that the effects will not be benign. Um
+we we may all be made redundant. We may be made superfluous.
+Um and a lot of people are worried about this and trying to think of ways in
+which to um coexist with these creatures
+right I mean this certainly this is the one of our the main topic for this forum I think this will be continuous
+yes questions issues for us now let me change to another uh the
+topic that you are very well known for the science communication and public uh sort of trust area. So you have had an
+an extraordinary ability to take a very complex scientific ideas and make them
+accessible to uh millions of people without losing the underlying science.
+uh that challenge seems particularly important today uh when misinformation
+can spread faster than scientific knowledge and AI is making it it easier
+than ever to create the convincing information that isn't true. So uh my
+question to you is what responsibility do do scientists have to uh communicate
+directly with the public in in this kind of environment? Science is beautiful. Science is
+wonderful. And uh every scientist should wish to convey that to as many people as
+possible. Um communication of it is difficult. Uh
+there are various ways in which people try to do it. Um I have been um
+an advocate of what I call the Carl Sean approach to uh conveying the wonder of
+science which is to stress the word wonder and to um not
+try to make it too friendly and mundane and ordinary.
+Um I call that the non-stick frying pan school of science communication where
+you say look science is all good and friendly. Um this even the space race can really be justified by the non-stick
+frying pan as a household byproduct of
+the space race. No, the space race is all about something much more grand than
+that, much more exciting than that. It's about exploring the universe.
+So, uh that's one um lesson, one um advocacy that I would put
+forward when talking about science is to be is to raise the sense of wonder
+rather than the sense of mundane ordinariness. Another thing, another
+sort of hint that I would give to people trying to communicate not just science to communicate anything, any academic
+subject is struggle. Strive to be understood.
+Do not strive to impress people. Do not language up your words to impress them
+with how good you are at using long words that nobody can understand. Um,
+too many communicators of academic subjects
+like to sound obscure because it makes them feel clever. It makes them feel
+high up and advanced. Don't do that. Try to be understood. Struggle to be understood. If you read,
+open a page of Charles Darwin, immediately you realize you're ushered
+into a great mind, the presence of a great mind, but also you're ushered into the presence of somebody who really,
+really wanted to be understood. He's struggling, striving,
+doing his utmost to be understood. If
+you go to a conference and you can't understand a word that somebody is saying, ask yourself the question, is
+this person showing off? Is this person trying to impress me with how learned he
+is and how obscure his subject is? Uh, don't do that. Try to make your
+subject as understandable as possible. The phrase physics envy has been coined.
+Physics is a genuinely difficult subject. Modern physics is genuinely
+mysterious. It doesn't need any additional obscurantism.
+There are other academic subjects which are actually really rather simple. But
+their practitioners are envious of physics and wish that their subject was
+a bit more obscure than it is and therefore try to language it up and make
+it more difficult to understand. As I say, don't do that.
+In fact, you know, I'm a physicist and and I've been making a lot of mistakes in that as well. [sighs] Uh, you know,
+I've been also trying to uh do better how to communicate. It is very hard. In
+fact, the uh you have a genuinely difficult subject. There are other subjects which are not genuinely difficult and their
+practitioners pretend that they are. Yeah. Yeah. But but again, you know, I
+saw myself it's when I was younger, it kind of really maybe I'll be showing off
+the also uh not knowing deep enough. So I don't I didn't even know how to say
+something much simple way. But really somebody who can explain in a simple way
+without losing the science that's actually very very that means that person knows the subject much deeper. So
+that requires quite a do you do you do you understand quantum physics because I I know that many
+physicists admit that they don't understand it but they still do do the math right still do the math still confusing
+uh yeah some things some days I feel I understand it better than some other days. So uh so again you know it is a
+continuous struggle of really understanding the the fundamental meaning of quantum physics and all
+from an evolutionary point of view. Our brains were never built to understand quantum mechanics. Our brains were never
+built to understand relativity. Our brains were built to understand how to
+hunt wilderbeast and to dig for tubers and roots and find a good place to spend
+the night and a good place to find water. What is truly remarkable actually is that our brains having been naturally
+selected to survive on the African plains nevertheless
+find themselves capable of making a pretty good fist of understanding
+things as difficult as relativity and quantum mechanics.
+you mentioned a little bit a while ago that uh your novel uh so I hear that you
+are writing a novel and and uh so so what happened it's now turning to uh the
+fiction is that something you cannot uh
+do with with what you as it's okay it's it's it's a science fiction novel um and uh it's about a a
+young woman scientist who wants to resuscitate
+an extinct human species. Mhm. Um Homo erectus. Homoctus.
+And um so it's it's the it's the drama of her struggle to bring to life
+Homo erectus. Uh, and um, I'm it's pretty much
+finished, but this the critics that I'm the criticism that I'm getting are that my characters don't have enough
+individuality. They all sound like me and and [laughter] is that what your Chat TPT and Claude
+said that you see. Yes. I mean, I I think I think that's wrong. I mean, I I think they they are different and I think that um
+that that Claude and Chat TPT discerned that. Um, but [clears throat] I can tell
+you writing a novel is more difficult than you might think. I don't I hadn't hadn't realized how difficult it is.
+So, how do they So, they are coming bring them in the modern world. Is that
+right? In your novel, a little bit in the future. In the future, um, how do those those future people
+react would react to to Yes. Um, I'm I'm not I'm not very good at wondering what I I'm trying to bring
+in a little bit of futuristic stuff. Um, and um,
+my heroine does, um, consult an an a futuristic AI agony aunt to try to
+advise her on her own love life. And so, um, I make a little concession to to AI
+there. So, you said it's almost finished. When when it's going to be published? Well,
+it sort of is finished, but I've got to make it better before I can give it to a publisher, I think.
+And when will it be translated in Korean? It'll probably be translated into Korean
+before any other language. The way the [laughter] way things are going. We are very looking forward to maybe AI
+can translate that too, right? Oh, no. We want a a real human translator. [laughter]
+[snorts] All right. So um yeah, what what are things you are most
+curious about these days besides writing novel and all that? I'm very curious about the origin of
+life which is which is the the major moment when when life became possible
+and it may be that it only happened on this planet. I don't believe that. I think it probably happened on lots of different planets around the world. Um
+but it clearly was a a an improbable chemical event. Um the
+event was the origin of the first self-replicating molecule, the first molecule that made a copy of itself,
+flaws and all mistakes and all. Once you've got that, then you have the
+possibility for the inception of the Darwinian
+process. Um, nobody knows how it happened on this planet. Nobody knows
+whether it happened more than once around the universe. Statistically, it
+seems highly probable that it did happen more than once around the universe. If you're one of those people who thinks
+that we are unique in the universe, then that commits you to the belief that the
+origin of life on this planet was a quite staggeringly
+improbable chemical event. I don't believe that. I believe it was a fairly
+improbable event, but not very improbable. And that means
+that there must be life elsewhere in the universe. Probably lots of life
+elsewhere in the universe. But even so, it may be so spaced out that it very
+seldom encounters another example elsewhere in the universe.
+When do you think you know I know that a lot of people are studying and uh doing research on the origin of life.
+how long we may take until we get some glimpse of of what's going on. It it's not quite obvious how we'll know. I
+mean, it it happened a very long time ago and so we may never know for certain how it happened.
+Probably the best we can hope for is a chemical model which is so plausible
+that we say yes that's such a plausible model it must have been something like that. And at present the best guess the
+most popular guess is the so-called RNA world where the origin the first self-replicating molecule was not DNA
+but possibly RNA which is a related molecule a similar molecule
+um but which has the additional capacity not only to replicate but also to
+catalyze in the way that protein does. So DNA is an excellent replicator, but
+it needs an enzyme, a protein enzyme in order to do so. And that's a catch 22.
+RNA is both a replicator, not a very good replicator, but it is a replicator and
+an enzyme, not a very good enzyme, but it can act as an enzyme. So it can
+perform both roles. So the idea is that the origin was RNA that performed both
+the replicating and the catalytic role and then DNA user the replication role
+and protein user the the catalytic role. Mhm. So listening to uh your
+descriptions just came to my mind it's how much AI can help you know there are very
+different kind of models you want to try out. So I can imagine uh AI could be
+quite beneficial uh for for trying uh I think you're right. Yes, that's a
+that's a very good point. Yes. So today we find ourselves at a moment when information is evolving at
+extraordinary speed and when we are creating machines that can participate
+in the process in ways we are only beginning to understand. That brings us
+back to one of the pressing topics face facing us today. How we encount ensure
+the beneficial uses of AI and avoid or mitigate the negative impacts. That's
+why uh events such as this week's forum are so important. Uh they bring together
+people across fields to examine and discuss and try to come up with the best
+path forward. Um, Richard, I know you're coming to Chicago in October and I look
+forward to seeing you there. And uh, once again, let's give him a big round
+of applause and let's close this session. [applause]
