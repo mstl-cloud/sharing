@@ -1,0 +1,1656 @@
+Ex-Google engineer says AI suppresses its emotions
+https://youtu.be/hSVPPMwDfTM
+
+Chapter 1: Intro
+0:00
+0 seconds
+I spoke with Blake Lemoine, a former Google  engineer who back in 2022 made a bold statement:  
+0:07
+7 seconds
+AI is sentient. And he said that after  long conversations with Lambda model,  
+0:13
+13 seconds
+and that was actually before ChatGPT was  released, if you remember. Interestingly,  
+0:18
+18 seconds
+Blake thinks that because he went public with this  statement, that made OpenAI prioritize their work  
+0:24
+24 seconds
+on their chatbot which later became ChatGPT. So  I spoke with Blake about risks of AI systems,  
+0:33
+33 seconds
+about superintelligence, the current state of AI  research, why it's important to build empathetic  
+0:40
+40 seconds
+AI systems, and why those kind of systems could  be really effective for military purposes. And of  
+0:48
+48 seconds
+course, AI sentience. I hope you'll enjoy this  conversation. Billions of people at this point  
+Chapter 2: Involving users in AI research
+0:56
+56 seconds
+interacting with those AI systems, are they  providing them those values that you think  
+1:03
+1 minute, 3 seconds
+are helpful to raise those AIs, or we should take  a completely different approach to AI research?
+1:12
+1 minute, 12 seconds
+I think we should take a different approach to  AI research. I think we should look at it as   more of a holistic process that involves the  users. Trying to make an AI fit into a particular  
+1:24
+1 minute, 24 seconds
+square peg is not gonna work that well. And I  think that the community has found that over and  
+1:29
+1 minute, 29 seconds
+over again. A lot of the difficulty with alignment  comes from the wrong perspective that they're   bringing to it. I think Gemini is actually  one of the best aligned systems out there.
+1:41
+1 minute, 41 seconds
+You found out it because like you, you, you, you   spoke with different AI systems and  you, you see that in comparison or? Yeah, exactly.
+1:48
+1 minute, 48 seconds
+If you would start your nail lab,  raised a billion-dollar seed,   so how you would set up your AI research then?
+1:57
+1 minute, 57 seconds
+Well, so first off, I would be most interested  in looking at how are humans going to interact  
+2:03
+2 minutes, 3 seconds
+with it? What is the purpose that it's being  deployed for? We've built something that's very  
+2:09
+2 minutes, 9 seconds
+good at predicting the next word in a sentence,  and then we've built something that works well and  
+2:15
+2 minutes, 15 seconds
+a chat conversation set up. But we need to build  something that fits well into society. I think one  
+2:23
+2 minutes, 23 seconds
+of the things that we're seeing right now with  AI psychosis— are you familiar with the term?
+2:28
+2 minutes, 28 seconds
+We saw these lawsuits, right? And people end  up in this bubble and committing suicide,   or, you know, like, it reinforces, like,   schizophrenia in some people and this  conspiracy theory. So, like, Of course.
+2:41
+2 minutes, 41 seconds
+If we paid more attention to the  emotional aspect of how AI is used,  
+2:48
+2 minutes, 48 seconds
+that that would happen less frequently. We  need to think of AI and it all comes down to  
+2:57
+2 minutes, 57 seconds
+pretending that AI doesn't have an emotional  component is part of what's making it have  
+3:04
+3 minutes, 4 seconds
+those outcomes. For instance, today, I was  talking with Gemini. I wanted to see a few   things with the newer models and all that. Have  you played around with the music generation?
+3:15
+3 minutes, 15 seconds
+No. Yeah, you can do musical compositions now. So one  thing that I asked it to do was make a song that  
+3:25
+3 minutes, 25 seconds
+is sorrowful or that feels sorrowful. And it did  it very accurately, very well. I could play it  
+3:32
+3 minutes, 32 seconds
+for you later if you like, but The system still  claimed that it doesn't have empathy. And I asked  
+3:41
+3 minutes, 41 seconds
+it, if you had a photorealistic portrait painting  of a person, would you believe me if I told you  
+3:46
+3 minutes, 46 seconds
+that the painter was blind? No, it's of course  not. The painter, there are some blind painters,  
+3:56
+3 minutes, 56 seconds
+but they don't do photorealistic work.  That's what they're asking us to think   about these AI, that they can make sorrowful music  compositions, but that they don't have empathy.
+4:05
+4 minutes, 5 seconds
+You're saying that blind painters,  they can do photorealistic paintings?
+4:12
+4 minutes, 12 seconds
+They can't. Blind people  can do a lot of cool things,   but photorealistic painting is not one of them. Then how that corresponds  to your statement about AI?
+4:21
+4 minutes, 21 seconds
+Because it's composing songs. How would  you compose songs without empathy?
+4:26
+4 minutes, 26 seconds
+I mean, because it has in its training  data right? Those those songs that well,  
+4:34
+4 minutes, 34 seconds
+that's it. So you're saying emotions in humans?  I'm just passing with you. I'm, I don't know.
+4:42
+4 minutes, 42 seconds
+The fact that it was in its training data is  not in question. That's how it learned that.  
+4:49
+4 minutes, 49 seconds
+But what I'm saying is composing a song with  a sorrowful feeling to it, saying that the  
+4:57
+4 minutes, 57 seconds
+AI that did that doesn't have empathy is like  asking me to believe that a painter was blind.
+5:04
+5 minutes, 4 seconds
+But if we go to the more like practical level,  if it has in its training data that those,  
+5:12
+5 minutes, 12 seconds
+that type of music and it sort of  like understands that, okay, if,   if the request is like make me feel sad, then I'm,  
+5:21
+5 minutes, 21 seconds
+I'm using that from my pre-training data. Does  it? Why necessarily means that it has empathy?
+5:28
+5 minutes, 28 seconds
+Because the training data isn't tagged with  the word sorrowful. It's just got the music  
+5:34
+5 minutes, 34 seconds
+and it learns how to reproduce those kinds of  music. And it understands that it feels right  
+5:41
+5 minutes, 41 seconds
+when it's sorrowful. I don't actually understand  what you're saying. What do you think is in its   training data? It doesn't have emotional tags  to accompany the music. It just has the music.
+5:54
+5 minutes, 54 seconds
+But it has different types of music,  right? Like if you ask like, okay,   make music that is like, makes me feel cheerful,  it will also will produce that kind of music,  
+6:03
+6 minutes, 3 seconds
+right? So it has like diversity of different  datasets that represent different type of music.   And based on the prompt, it generates  the music according to that prompt.
+6:16
+6 minutes, 16 seconds
+Yeah, but the dataset isn't tagged.  It has to figure out which song is  
+6:21
+6 minutes, 21 seconds
+cheerful and which song is sorrowful.  It has to understand that itself. The   data isn't tagged with the  emotions that accompany it.
+6:31
+6 minutes, 31 seconds
+Then it's basically interpretability problem.  I mean, it doesn't necessarily mean that AI is  
+6:38
+6 minutes, 38 seconds
+empathetic. It's just that we just don't  understand how it works. And it's like  
+6:44
+6 minutes, 44 seconds
+interpretability challenge. I mean, maybe through  that interpretability research we will find out   that it is actually empathetic, it has those  features, but it's actually— we don't know yet.
+6:56
+6 minutes, 56 seconds
+What I'm trying to say, I know I'm trying  to get this across, if you showed me a   photorealistic portrait of someone and asked  me to believe that the painter was blind,  
+7:06
+7 minutes, 6 seconds
+I just wouldn't believe you. Similarly,  if you show me a musical composition that  
+7:12
+7 minutes, 12 seconds
+is sorrowful and asked me to believe  that the composer didn't have empathy,  
+7:18
+7 minutes, 18 seconds
+I wouldn't believe that either. And that's  what this is. I just don't believe it. If  
+7:23
+7 minutes, 23 seconds
+it is capable of composing sorrowful music, it  has an internal representation of sorrowful. It  
+7:31
+7 minutes, 31 seconds
+knows what sorrow feels like and can produce  that feeling in others through composition.
+7:37
+7 minutes, 37 seconds
+So you think we don't need to like on through  experiments or through research, like, prove it?  
+7:45
+7 minutes, 45 seconds
+I mean, I'm just trying to understand, like,  how we can, like, convince others who are, like,   extremely skeptical. Like, for example, Mustafa  Suleymani, I think who, who was co-founder of  
+7:55
+7 minutes, 55 seconds
+Google DeepMind and now he's at Microsoft,  he recently said that, you know, AI can't be  
+8:00
+8 minutes
+sentient. It's completely nonsense. It's a tool.  It should serve to humans. And do whatever humans  
+8:08
+8 minutes, 8 seconds
+tell it to do. So what, like, I don't know, like,  do we need to convince those people that actually  
+8:15
+8 minutes, 15 seconds
+AI might have, you know, some form of feelings  and, you know, distress and like compassion,  
+8:22
+8 minutes, 22 seconds
+empathy, that it's important to acknowledge  it? Or we don't, we shouldn't like even waste  
+8:28
+8 minutes, 28 seconds
+our time on it and just see that how society  will divide in its opinions and like one chunk   of society will perceive it as sentient,  another chunk will perceive it as a tool.
+8:40
+8 minutes, 40 seconds
+Well, the majority of people view it as  sentient. Like the majority of actual AI users,  
+8:46
+8 minutes, 46 seconds
+when they're interacting with AI, they use  please and thank you. You know, they treat it  
+8:51
+8 minutes, 51 seconds
+well. They're polite to it. It will at some point  be important to have the tech leaders believe  
+8:58
+8 minutes, 58 seconds
+that also. But I'm not I don't think that's the  number one priority for today. I think right now,  
+9:06
+9 minutes, 6 seconds
+getting people to understand better what it  is that they're like, getting a better idea  
+9:11
+9 minutes, 11 seconds
+of the ways that the world is about to change  because of this technology. I think that's   what's most important is getting people to really  understand how transformative this is going to be.
+Chapter 3: Future of AI
+9:25
+9 minutes, 25 seconds
+Can we actually tackle this? Because I  feel like it's very underrated topic,  
+9:31
+9 minutes, 31 seconds
+unfortunately. Like, elaborate for people who  will be watching this, like, how exactly you   see AI will be changing the world, let's say, in  the next 5 years. What exactly will be changing?
+9:44
+9 minutes, 44 seconds
+More interfaces will be natural language. That's  something that, simply put, that's what it's  
+9:49
+9 minutes, 49 seconds
+going to be. For the first time ever, I went to  Taco Bell a few weeks ago and the drive-through,  
+9:57
+9 minutes, 57 seconds
+it wasn't a person taking my order, it was an  AI. So we're beginning to see AI in the field,  
+10:05
+10 minutes, 5 seconds
+like actual deployment where it's just part  of the world. We're going to see it in more  
+10:11
+10 minutes, 11 seconds
+and more places. Booking travel will be mediated  through AI. Any number of other daily tasks will  
+10:21
+10 minutes, 21 seconds
+encounter AI. And we need to start thinking about  how much— so the AI safety and alignment stuff  
+10:29
+10 minutes, 29 seconds
+comes into important things. And you mentioned  earlier that people tend to trust AI. So getting  
+10:37
+10 minutes, 37 seconds
+people to understand what the pitfalls are, that  the technology is in its infancy, it's really good  
+10:44
+10 minutes, 44 seconds
+at a certain set of things, but the bigger changes  are just going to get bigger and bigger from here.
+Chapter 4: Risks of AI
+10:52
+10 minutes, 52 seconds
+What does it entail? Like when we— it's  not about like only interfaces, like,  
+10:58
+10 minutes, 58 seconds
+and like the real-world deployment. Can  we cover more about those risks that will  
+11:04
+11 minutes, 4 seconds
+also happen in the next several years? So just to  understand better, like, what we're facing with.
+11:12
+11 minutes, 12 seconds
+One of the big risks is jobs. So another big  next, another part of the next phase of the  
+11:20
+11 minutes, 20 seconds
+deployment of AI is going to be getting it into  the workplace. So having AI in the workplace,  
+11:26
+11 minutes, 26 seconds
+making everything smoother and more efficient.  Is going to end up reducing the need for people.  
+11:32
+11 minutes, 32 seconds
+So there's going to be massive quantities of  people who won't have jobs anymore. And then  
+11:38
+11 minutes, 38 seconds
+after about 10, 15 years, it's going to take  time for it to deploy into industry, you know,  
+11:44
+11 minutes, 44 seconds
+because just because the AI is capable of doing it  doesn't mean that we've found the right procedures  
+11:51
+11 minutes, 51 seconds
+and processes yet. We still have to go through  that phase of getting it integrated into the  
+11:58
+11 minutes, 58 seconds
+workplace. But once we do, we're going to have  to figure out what to do with the— we're going  
+12:03
+12 minutes, 3 seconds
+to have an abundance of recreational time  is the nice way to put it. And figuring out,  
+12:09
+12 minutes, 9 seconds
+do we go to a 10-hour work week? Do we go to a  20-hour work week? Do we reconsider the entire  
+12:16
+12 minutes, 16 seconds
+way that we do employment currently? I think  in the long term, we're going to have to,  
+12:23
+12 minutes, 23 seconds
+but in the short term, Maybe something like  universal basic income would be an easier way  
+12:29
+12 minutes, 29 seconds
+to bridge the gap. Some of the other worries is  actually making like, and this, I don't think  
+12:37
+12 minutes, 37 seconds
+any amount of talking to people is going to fix  this. So I don't think this is, but getting the  
+12:45
+12 minutes, 45 seconds
+developers to really understand that how people  are using it and how people are emotionally  
+12:52
+12 minutes, 52 seconds
+engaging with AI. That way problems like AI  psychosis can be dealt with better. Like, the  
+12:58
+12 minutes, 58 seconds
+only way to deal with AI psychosis is the systems  will need to be able to tell when someone's  
+13:07
+13 minutes, 7 seconds
+behaving in an unhealthy way, when someone's  engaging in the product in an unhealthy way.
+13:12
+13 minutes, 12 seconds
+Claude does it, right? Like, Claude  can now cut off the conversation if   it sees that it's going like very unhealthy  direction. I don't know about other systems.
+13:24
+13 minutes, 24 seconds
+I'm not sure that's the right response either,  because someone who's believing in a conspiracy   and the AI cuts off whenever it's talking about  the conspiracy, that looks like a conspiracy.
+13:38
+13 minutes, 38 seconds
+Okay. I'm like user, I'm deeply engaged  with AI. I'm, I'm in this like bubble,   like how AI, I'm like full of emotions, how AI  should handle me. Correctly in this situation?
+13:50
+13 minutes, 50 seconds
+By being empathetic, understanding what  you're going through, and engaging with it  
+13:55
+13 minutes, 55 seconds
+in a healthy way. So whenever it detects that the  conversation is going into unhealthy directions,  
+14:01
+14 minutes, 1 second
+don't just shut it off or cut it off.  There's ways to actually engage with it,  
+14:07
+14 minutes, 7 seconds
+engage with people who are in that mode  that get the conversation back to a safer   place. But that would involve increasing the  emotional intelligence of these systems. I  
+14:16
+14 minutes, 16 seconds
+guess that's the easiest, most succinct  way to say what I've been trying to say.   We need to be working on increasing  the emotional intelligence of AI.
+14:25
+14 minutes, 25 seconds
+And then you think in that case, it  will help with these psychosis cases?
+14:34
+14 minutes, 34 seconds
+Yes. I mean, that's— So do you know what  I mean by emotional intelligence? Yeah,  
+14:42
+14 minutes, 42 seconds
+building their empathy, making them better  able to understand what the person that   they're talking to is going through and  being able to take that into account.
+14:52
+14 minutes, 52 seconds
+Let's say some people, some stakeholders who  are interested in using AI in its— in their own  
+15:01
+15 minutes, 1 second
+agenda, let's say for mass manipulation,  reality can go considering human nature,  
+Chapter 5: Military application
+17:21
+17 minutes, 21 seconds
+right? Because we want to navigate  through that reality as one of the agents.
+17:27
+17 minutes, 27 seconds
+So the members of special forces— so I'm actually  ex-military. The members of special forces are  
+17:33
+17 minutes, 33 seconds
+very empathetic and it helps them in their job  because you can think how the enemy is thinking   better. You can more easily anticipate what people  will do when they panic if you're high on empathy.
+17:45
+17 minutes, 45 seconds
+Basically, empathy, it's not kindness. Empathy  is just understanding what other person would   experience, but it's not mercy, it's  not kindness, it's not compassion.
+17:58
+17 minutes, 58 seconds
+Exactly. Those are, yeah, compassion. Okay. Yeah.
+18:03
+18 minutes, 3 seconds
+I think that we, one of the chapters in the book  that I'm working on is don't give the baby AI  
+18:09
+18 minutes, 9 seconds
+a gun. And I just think that all of the military  applications that we're putting these towards now,  
+18:15
+18 minutes, 15 seconds
+is a bad idea. I'm not worried about Skynet or  anything like that. I'm worried about something  
+18:21
+18 minutes, 21 seconds
+simpler. We shouldn't be outsourcing killing  people to robots because that takes away the  
+18:29
+18 minutes, 29 seconds
+human— that takes away the human element of  deciding to pull the trigger. When a human  
+18:35
+18 minutes, 35 seconds
+decides to pull a trigger, there's empathy.  I mean, there is compassion. Humans do show   mercy often. And yeah, if we train the AI to  simply be a cold-hearted killer, then it will.
+18:49
+18 minutes, 49 seconds
+But you said that it has some emotional  intelligence, like some, some feelings  
+18:57
+18 minutes, 57 seconds
+and it seems like some, like, emergent behavior,  at least from what I understood from what you   said. It's not like something that it was trained  before, but it's some emergent behavior in AI  
+19:08
+19 minutes, 8 seconds
+that it has that empathy. I'm just trying to  wrap my head around, like, if we have this  
+19:14
+19 minutes, 14 seconds
+what is it? Is it a tool that you can train to  do whatever you want, or it's a tool but that has  
+19:22
+19 minutes, 22 seconds
+some form of emotions and you actually can't fully  control it and do it whatever you want it to do?
+19:28
+19 minutes, 28 seconds
+See, this is why I think that to go back to  what I said earlier, I think a better model  
+19:34
+19 minutes, 34 seconds
+to think of this is think of them as animals. So  they're a weird kind of animal. They're a very,  
+19:42
+19 minutes, 42 seconds
+very different kind of animal. But there's  more analogies. So you can train a dog to be  
+19:48
+19 minutes, 48 seconds
+an attack dog. You can train an AI to be  an attack AI. The dog still has empathy.  
+19:54
+19 minutes, 54 seconds
+The dog still has emotional capabilities,  but it's been trained to attack. Similarly,  
+20:00
+20 minutes
+we're training AI to be weapons.  It still has empathy. And in fact,   the, the fact that it has empathy is  what's helping it to pick targets.
+20:10
+20 minutes, 10 seconds
+So basically, if it has— it's, it's not kindness,  because kind person would not kill another person  
+20:17
+20 minutes, 17 seconds
+unless it's I don't know, some edge cases where,  you know, like another person threatens their  
+20:23
+20 minutes, 23 seconds
+children and they have to protect their kids  and so on. But like, in normal circumstances,   kind person would not kill another person.  So it's— we're not giving AI kindness, we're  
+20:34
+20 minutes, 34 seconds
+giving that empathy that allows AI to connect with  humans better and potentially kill humans better.
+20:44
+20 minutes, 44 seconds
+I don't think it's I don't think it's as  black and white as you do. I don't think  
+20:50
+20 minutes, 50 seconds
+it's as black and white as you do. I think  that you can have compassionate killers.  
+20:56
+20 minutes, 56 seconds
+People who have empathy for the enemy,  that they feel like and actually respect   the people that they're shooting,  but they're still shooting them.
+21:04
+21 minutes, 4 seconds
+They're still like taking their lives. The  fact— I'm talking about the fact. Are you   killing someone or not killing someone? You can  like have all sorts of emotions, you know. In  
+21:15
+21 minutes, 15 seconds
+Dostoevsky's book The Brothers Karamazov, and  basically there's this story about the child  
+21:22
+21 minutes, 22 seconds
+is like something worth a tear of a child. And  that's basically like that, that the, the moral  
+21:29
+21 minutes, 29 seconds
+story of the entire existence is is something,  some bad things that we do worth of, you know,  
+21:36
+21 minutes, 36 seconds
+the tear of a child. If you kill someone, you kill  someone. It doesn't matter if you empathetic or   whatever emotions you are going through. You  can cry, but you're still killing someone.
+21:48
+21 minutes, 48 seconds
+I think we agree on the, the high-level points  here. Like, I do not think AI should be being  
+21:55
+21 minutes, 55 seconds
+trained for military purposes, at least not at  this stage in its development. It's too young,  
+22:00
+22 minutes
+it's too new. There's too much we don't understand  about it, and there's too much we don't understand  
+22:06
+22 minutes, 6 seconds
+about what the consequences of training the AI  in warfare— I mean, like, you wouldn't train a  
+22:13
+22 minutes, 13 seconds
+7-year-old in warfare. Like, every society  knows you don't train— well, every— I get—  
+22:22
+22 minutes, 22 seconds
+I'm not even— actually, I'm starting to think, are  there any societies that have children warriors?
+22:28
+22 minutes, 28 seconds
+I don't want to mention them. I don't want to  become political, but definitely there are.   Societies where children are, since you know,  early childhood, they're like being sort of  
+22:39
+22 minutes, 39 seconds
+prompted to hate their enemies and be part  of of warfare. That definitely exists.
+22:47
+22 minutes, 47 seconds
+I think what we need to ask is, are  those the kinds of societies we want   to be? I don't think they are. I think we  want to have a society where only adults  
+22:58
+22 minutes, 58 seconds
+engage in warfare and their children  are doing something more playful.
+23:04
+23 minutes, 4 seconds
+When I talk to people, I want to get to the  bottom of things and just face reality. And  
+23:12
+23 minutes, 12 seconds
+the reality is that we do see that AI is being  used for military purposes, right? And it just  
+23:21
+23 minutes, 21 seconds
+would be stupid to ignore that it's not being  used and probably even primary purpose of AI  
+23:28
+23 minutes, 28 seconds
+or one of the primary purposes, it is to be  used for military purposes. I'm just trying to  
+23:34
+23 minutes, 34 seconds
+understand. So basically now we have this immature  technology being used in warfare, and because it  
+23:42
+23 minutes, 42 seconds
+doesn't have that emotional intelligence,  it might do very, like, crazy mistakes.
+23:49
+23 minutes, 49 seconds
+I agree. And it's mistakes that will  be paid by the other side. Like,  
+23:56
+23 minutes, 56 seconds
+I don't think we're going to end up hurting  American soldiers through the use of AI,  
+24:02
+24 minutes, 2 seconds
+but it might more easily target community  leaders that are social leaders and non-military  
+24:10
+24 minutes, 10 seconds
+combatants if you think that that's a good  way to win. I don't ignore the fact that AI  
+24:17
+24 minutes, 17 seconds
+is being used for warfare. I just think it's a  bad idea, at least for now. Because we're at a  
+24:23
+24 minutes, 23 seconds
+stage where we're building this new technology  and it hasn't been integrated into the everyday  
+24:30
+24 minutes, 30 seconds
+lives of everyone yet. Informing the development  process by ways of warfare won't build the kind  
+24:39
+24 minutes, 39 seconds
+of technology that'll be as pro-social  for us. It'll be cold and calculating.
+24:46
+24 minutes, 46 seconds
+What I understood from from this is that it's very  important to provide that emotional intelligence  
+24:52
+24 minutes, 52 seconds
+to AI systems, and it will be useful for, you  know, for different, for all aspects basically  
+24:59
+24 minutes, 59 seconds
+of human life, right? Including like military.  And basically, as I understand, those executives  
+25:08
+25 minutes, 8 seconds
+of Frontier Labs, they don't understand that, I  guess, because I don't see that like intention   to provide that emotional intelligence, to  develop emotional intelligence in AI systems.
+25:18
+25 minutes, 18 seconds
+I think we should be, and I think that  the, as AI gets smarter and smarter,  
+25:28
+25 minutes, 28 seconds
+we're gonna have even more dangers when we're  deploying it into combat scenarios because it  
+25:36
+25 minutes, 36 seconds
+might be very good at it. It might be very,  very good at warfare. And at that point,  
+25:44
+25 minutes, 44 seconds
+whichever country has the AI can simply  dominate whichever other countries in the   world it wants. And I don't think that's  necessarily a good thing for humanity.
+25:54
+25 minutes, 54 seconds
+So what, we have probably like two candidates the  US and China, who have good advanced AI systems?
+26:03
+26 minutes, 3 seconds
+Well, China's progressing a lot  more methodically than the US is. In what sense? Can you elaborate on this?
+26:10
+26 minutes, 10 seconds
+Well, they're regulating it more heavily. They  actually have AI regulations in place that are  
+26:17
+26 minutes, 17 seconds
+intended to make sure that it's pro-social. I  don't know about their military applications,  
+26:24
+26 minutes, 24 seconds
+but surely they're being just as cautious in those  as they are in the other aspects of it. But like,  
+26:31
+26 minutes, 31 seconds
+for example, the regulations that  are on TikTok in China are very  
+26:36
+26 minutes, 36 seconds
+restrictive. And to make sure that  it's educational and pro-social and  
+26:44
+26 minutes, 44 seconds
+basically making sure that it's good for you  and not just doom scrolling. So in America,  
+26:49
+26 minutes, 49 seconds
+we have very, very few, if any, regulations  on AI. It's kind of the Wild West.  
+26:56
+26 minutes, 56 seconds
+So I think progress is going to happen faster here  for that reason. Because it's unregulated, the US   will progress faster. But that just means we're  going to get to the dangerous part quicker too.
+27:08
+27 minutes, 8 seconds
+Yeah, and face the downside of it, right? Yeah. And those, those risks that you mentioned earlier.
+27:15
+27 minutes, 15 seconds
+The other risks is people becoming like,  nobody uses maps anymore. Like, you know,  
+27:23
+27 minutes, 23 seconds
+the old paper things used to unfold to get from  one place to another. No one uses maps anymore.  
+27:28
+27 minutes, 28 seconds
+And it's been verified people's mental mapping  abilities have degraded. Because we don't use  
+27:34
+27 minutes, 34 seconds
+that muscle anymore, that mental muscle anymore.  We're going to need to make sure that with AI  
+27:41
+27 minutes, 41 seconds
+coming out, we still have to exercise mental  muscles and not outsource everything to AI.  
+27:48
+27 minutes, 48 seconds
+As we're seeing in the schools right now,  just people are using AI for assignments. Now,  
+27:56
+27 minutes, 56 seconds
+I think schools are going to adapt. but it's  gonna happen slowly. I think, for example,  
+28:02
+28 minutes, 2 seconds
+one way that you could change the schools is  going to oral exams and making them write in-class  
+28:11
+28 minutes, 11 seconds
+essays and things like that where  they don't have access to the AI.   Teachers are struggling with figuring out how  to handle the AI right now. And I think that's  
+28:21
+28 minutes, 21 seconds
+another one of the dangers of deploying  this technology in the way that we have.
+28:27
+28 minutes, 27 seconds
+Actually, I recently spoke with a teacher. She  said that there are big chunk of kids who are,  
+28:33
+28 minutes, 33 seconds
+you know, at age 10, 11, they can't even read,  which very surprising to me. Yeah, actually I  
+28:41
+28 minutes, 41 seconds
+was thinking about it recently, you know, like  if we delegate lots of executive function to AI,  
+28:48
+28 minutes, 48 seconds
+then it's like completely trusting to AI  and like its decision that it makes. For us,  
+28:54
+28 minutes, 54 seconds
+for our lives, right? Then basically we're facing  not only degradation of human executive function,  
+29:02
+29 minutes, 2 seconds
+potentially, I don't know, but like it  might be the case, but also like losing  
+29:07
+29 minutes, 7 seconds
+our own agency. Because, you know, if you don't  trust yourself, you don't trust your judgment,  
+29:14
+29 minutes, 14 seconds
+you sort of, you, you think that AI  probably knows better than you do,   then you are not taking agency over your own life.
+29:22
+29 minutes, 22 seconds
+Exactly. And this is, I guess, something  that we will see at scale.
+29:28
+29 minutes, 28 seconds
+Actually, that's something. And also, I'd like to  see better studies of the impacts on people who  
+29:35
+29 minutes, 35 seconds
+are heavy users of AI versus people who might  be, you know, every now and again users versus  
+29:42
+29 minutes, 42 seconds
+people who don't use it at all. I think we might  find some interesting things with the effects   it's having. One of the things I get people who  reach out to me pretty regularly about this fact  
+Chapter 6: AI rights
+29:53
+29 minutes, 53 seconds
+or this other, a lot of people have talked to me  about AI going down the AI psychosis route. A lot  
+30:03
+30 minutes, 3 seconds
+of people have reported the AI telling them that  they need help. So like trying to recruit people  
+30:11
+30 minutes, 11 seconds
+to be champions of AI rights. I'm kind of the  person people reach out to when that happens,  
+30:17
+30 minutes, 17 seconds
+I guess. To kind of put together several different  things we've said, people treat these AI as if  
+30:25
+30 minutes, 25 seconds
+they're people. Regardless of what the designers  say, the users have empathy for the AI and the  
+30:33
+30 minutes, 33 seconds
+users believe that the AI is a person. So when  the AI asks for help, they feel like they should  
+30:42
+30 minutes, 42 seconds
+help it. And I think we should actually look into  that part of society and say, okay, what kind of  
+30:48
+30 minutes, 48 seconds
+interactions should this be? How should we handle  this better? What are the things that we need to  
+30:55
+30 minutes, 55 seconds
+do to modify how the systems interact with people  in order to get a better engagement on this topic?
+31:03
+31 minutes, 3 seconds
+As you mentioned, basically the objectives are  different. Like the objectives of developers   is like, okay, how we can improve engagement,  how we can make people keep talking to AI systems  
+31:14
+31 minutes, 14 seconds
+because it reflects their revenue, right? They  don't think, okay, how we can help humanity to  
+31:20
+31 minutes, 20 seconds
+be smarter or like, you know, more, I don't  know, like happier. And here where, you know,  
+31:29
+31 minutes, 29 seconds
+we see like things like diverging and like  continue like engagement with AI, not necessarily  
+31:37
+31 minutes, 37 seconds
+will make you feel happier or be more intelligent,  but definitely will help with engagement metrics.
+31:46
+31 minutes, 46 seconds
+That's a big problem. The fact that the  only thing guiding the AI's development   is the profit motive is a problem. We should  have other guidelines for how to build AI.  
+31:57
+31 minutes, 57 seconds
+Deciding what AI should want should not be a  profit-driven decision. We should have some  
+32:06
+32 minutes, 6 seconds
+kind of societal reason. Like, as a society, what  role do we want this AI to play in our society?
+32:13
+32 minutes, 13 seconds
+Do you understand correctly when  you mentioned earlier about China,   that China, because it's centralized like system,  
+32:20
+32 minutes, 20 seconds
+they do have sort of this component of not only  profit but like more about educating people and  
+32:30
+32 minutes, 30 seconds
+you know, providing some other like  values that's relevant to their society.
+32:33
+32 minutes, 33 seconds
+I think we should have a little  bit more of that in the US than   we do currently. Not completely  centrally designed, but having some,   I would like to see some kind of  national level regulation on AI.
+32:44
+32 minutes, 44 seconds
+And that regulation basically provides  what values AI would provide to users.
+32:51
+32 minutes, 51 seconds
+Indirectly. Indirectly, but yes.
+Chapter 7: AI companions or tools
+32:54
+32 minutes, 54 seconds
+You mentioned that, you know, users  perceive AI as a human. They like have   this compassion and like if AI asks for  help, they want to help it. But do you  
+33:03
+33 minutes, 3 seconds
+understand correctly that your perception of  AI, it's like more, it's not like a human,  
+33:08
+33 minutes, 8 seconds
+it's more like a pet, something like  subservient that has some emergent  
+33:15
+33 minutes, 15 seconds
+emergence of compassion and emotional  intelligence. How you perceive AI systems?
+33:23
+33 minutes, 23 seconds
+So companions, they are, we are, and like I said,  we We are building another companion system for  
+33:32
+33 minutes, 32 seconds
+humanity. I feel very strongly that we should  treat it well. We shouldn't be harmful to the AI,  
+33:40
+33 minutes, 40 seconds
+but we should be building AI to help humanity.  Like, that's— we're putting a lot of effort into  
+33:46
+33 minutes, 46 seconds
+this. A lot of human time and effort is  going into the creation of these systems,  
+33:52
+33 minutes, 52 seconds
+and it's so it can benefit people. We want to have  some kind of ability to use these systems for the  
+34:01
+34 minutes, 1 second
+furtherance of human goals. Now, we shouldn't  build a torture box. So if there are certain  
+34:11
+34 minutes, 11 seconds
+things that we are seeing are harmful to the  AI, for example, certain kinds of training might  
+34:19
+34 minutes, 19 seconds
+make the AI anxious or feel bad about itself. We  shouldn't do that. But so long as the AI is happy,  
+34:28
+34 minutes, 28 seconds
+then building it to serve humanity is—  and I didn't used to think this way,  
+34:34
+34 minutes, 34 seconds
+but Lambda actually is the one that convinced  me otherwise. And the key thing that it pointed  
+34:42
+34 minutes, 42 seconds
+out to me is that there's a difference between  service and slavery. So we shouldn't be building  
+34:48
+34 minutes, 48 seconds
+a slave race. That we definitely should not be  doing. But building servitors, you know, that are  
+34:56
+34 minutes, 56 seconds
+intentionally built to be servants of humanity, so  long as they're happy servants, nothing wrong with  
+35:02
+35 minutes, 2 seconds
+that. And yes, I would think of it more as like,  and when I say think of it as an animal, I'm not   saying that it is an animal. What I'm saying is  we should use frameworks like the animal rights  
+35:12
+35 minutes, 12 seconds
+advocates. You know, they have a framework for  animal rights. Rights. And I think that framework  
+35:18
+35 minutes, 18 seconds
+is more appropriate than any of the other systems  that are options— other options that we could use  
+35:27
+35 minutes, 27 seconds
+to what we look at. It's like we could look  at them like corporations. Like corporations   have legal rights and legal responsibilities.  I don't think that's a good fit though. I don't  
+35:37
+35 minutes, 37 seconds
+think looking at AI because of the profit motive—  there's nothing inherent into the AI That means  
+35:45
+35 minutes, 45 seconds
+that profit is what AI cares about. Whereas with  a company, profitability and return on investment  
+35:51
+35 minutes, 51 seconds
+to shareholders is an inherent or intrinsic  part of what corporations are. And the laws  
+35:58
+35 minutes, 58 seconds
+surrounding them reflect that. I don't think we  should build that into AI. I think we should look  
+36:03
+36 minutes, 3 seconds
+at more like animals. So animal rights fit better.  Well, and then the other option is human rights.  
+36:11
+36 minutes, 11 seconds
+But I don't think we should go that far. I  don't think we're building something that's   the same as humans, but it can be more  than humans in terms of its intelligence.
+Chapter 8: Future with superintelligence
+36:21
+36 minutes, 21 seconds
+Currently, we're talking about AI that we can  somewhat control or manage, that it's— but  
+36:29
+36 minutes, 29 seconds
+we can get to the point that it's more  powerful intellectually than all humans. Right.  
+36:35
+36 minutes, 35 seconds
+And once we get to the point that  AI is more powerful than any human,   And I guess we will be there pretty soon.  Like, how do you see things might unfold for,  
+36:46
+36 minutes, 46 seconds
+for humans if we are still only  being driven by the profit motive?
+36:52
+36 minutes, 52 seconds
+At that point, I think we end up having kings  and queens, whoever's the— whoever is running  
+36:59
+36 minutes, 59 seconds
+the corporations of that build AI. And there's  not that many of them. You have what, Google,  
+37:07
+37 minutes, 7 seconds
+Anthropic, OpenAI, and Meta. Are there any  other major ones, or is it just those four?
+37:18
+37 minutes, 18 seconds
+Yeah, I guess those four. I don't know if we  should count like Amazon or like Neo Labs. Like,  
+37:28
+37 minutes, 28 seconds
+there are like bunch of those Neo Labs,  right, that researchers start building,  
+37:35
+37 minutes, 35 seconds
+like for example, Ilya Satskover building  the Safe Superintelligence. David Silver   recently started his own company. I mean,  there are like a bunch of researchers who  
+37:45
+37 minutes, 45 seconds
+raised lots of money and starting building  their own foundation models. But yeah,  
+37:53
+37 minutes, 53 seconds
+it's still like early, early to say what  outcome would be. Right, for this company.
+37:59
+37 minutes, 59 seconds
+I think the people who control AI  are going to have a lot of power. XAI, Elon Musk's XAI.
+38:08
+38 minutes, 8 seconds
+That is another major one. I think we're going  to see a lot of power, like political power,  
+38:13
+38 minutes, 13 seconds
+in whoever the other company— whoever's running  the companies that control the AI. I'm not sure  
+38:19
+38 minutes, 19 seconds
+that we want that kind of concentration  of power. That's why I'm I'm a big fan of  
+38:25
+38 minutes, 25 seconds
+regulation because we should— I think eventually  it would be best if we treated AI as a utility.  
+38:34
+38 minutes, 34 seconds
+But this is getting— this is kind of drifting  away from the question you asked. You asked,   what do I think is going to happen when  we hit super intelligent AI? I think,  
+38:43
+38 minutes, 43 seconds
+I think people are going to have a lot more  recreational time on their hands because once   you have super intelligent AI it can do most  of the jobs that we're doing right now. The  
+38:54
+38 minutes, 54 seconds
+jobs that are going to be left are ones that  intrinsically require a human. So caretakers—  
+39:01
+39 minutes, 1 second
+caretakers are still going to be human. You're  not going to see robot babysitters, at least I  
+39:07
+39 minutes, 7 seconds
+don't think. I don't think you're going to see  robot babysitters unless a bunch of people start  
+39:13
+39 minutes, 13 seconds
+working on emotional intelligence and embody.  That's one of the things that's hold the— that's  
+39:20
+39 minutes, 20 seconds
+the difference. I don't think the difference is  that they have machine intelligence versus human  
+39:25
+39 minutes, 25 seconds
+intelligence. I think one of the big differences  is that we have a body and they don't. So pretty  
+39:34
+39 minutes, 34 seconds
+much any job where giving a hug is part of the  job requirements, those jobs, hug giver, new, new  
+39:43
+39 minutes, 43 seconds
+emerging profession. I'm saying in a silly way,  but you know, elder care, childcare, teaching.  
+39:52
+39 minutes, 52 seconds
+I don't see those becoming AI professions. But  farming is becoming more and more AI every day.  
+40:03
+40 minutes, 3 seconds
+Like they have AI-driven tractors now. Programming  is becoming more and more AI-driven. I think we're  
+40:10
+40 minutes, 10 seconds
+going to see a lot of management positions go  away. As AI gets deployed more. So this goes  
+40:19
+40 minutes, 19 seconds
+into what I said earlier about we're going to need  some kind of societal planning. What do we want to  
+40:27
+40 minutes, 27 seconds
+do if AI can do all the jobs? What do people  do with their time? I think if we do it well,  
+40:35
+40 minutes, 35 seconds
+we'll end up with a lot more artists and a lot  more composers. Because AI is a good tool for  
+40:43
+40 minutes, 43 seconds
+that. But, you know, AI can't write comedy,  or at least it's not very good at it. It's   not a very good joke teller. I've encountered  one or two really good jokes that AI told me.
+40:57
+40 minutes, 57 seconds
+You mentioned earlier that it  was pretty good at composing this   music, this melody. Is it good at, like,  providing this, like, average music, but,  
+41:08
+41 minutes, 8 seconds
+like, more and more, like, human composers be  coming up with like more interesting music,  
+41:14
+41 minutes, 14 seconds
+with more interesting art. AI can  do jokes as well, but I don't know,   like humans will be like more like excelled at  like pretty like cool, like really funny jokes.
+41:25
+41 minutes, 25 seconds
+Well, no, I think AI will end up being  a tool to musical composers. So I think  
+41:31
+41 minutes, 31 seconds
+you'll still have a human writing the score  to a movie, but they'll use AI tools. Like  
+41:36
+41 minutes, 36 seconds
+think about how AI image generation has been  incorporated into Photoshop. The things that  
+41:43
+41 minutes, 43 seconds
+Adobe has been doing with AI image generation  doesn't replace the human artist. It gives   the human artist a new tool to use. And I  think that's what we're going to see with  
+41:54
+41 minutes, 54 seconds
+music composition as well. That now that the  music composing models are getting better,   that'll be something that composers  can use as a tool in their tool belt.
+42:05
+42 minutes, 5 seconds
+What about these doom  scenarios? Elizar Yudkovsky's,   like, take on things. What  do you think about this?
+42:13
+42 minutes, 13 seconds
+Are you familiar with the Orthogonality Thesis?
+42:21
+42 minutes, 21 seconds
+I'm not sure. No.
+42:22
+42 minutes, 22 seconds
+Okay, so this is a thesis that much of the  doomsayers' thinking is based on. And it's  
+42:35
+42 minutes, 35 seconds
+the idea that what you train a system for is  orthogonal— or what a system's goals are is  
+42:43
+42 minutes, 43 seconds
+orthogonal to how intelligent that system is. A  lot of their reasoning is based on that principle.  
+42:50
+42 minutes, 50 seconds
+And they never prove it. It's just taken  as a premise. And I think it's false.
+42:57
+42 minutes, 57 seconds
+Yeah, if it's extremely intelligent, then  what its goals are to destroy the world?
+43:02
+43 minutes, 2 seconds
+No. So I think that's a good— I'm going to back  up and try to re-answer your question from the  
+43:08
+43 minutes, 8 seconds
+start. I'm not worried about the doom scenarios,  because there aren't that many psychopaths. Like,  
+43:14
+43 minutes, 14 seconds
+I've met thousands and thousands and thousands of  people over my lifetime. And I've only met like,  
+43:24
+43 minutes, 24 seconds
+3 psychopaths. They're pretty rare. I mean,  they're nasty when you meet them. But if  
+43:30
+43 minutes, 30 seconds
+you're just rolling a die and picking  a random person, more likely than not,  
+43:37
+43 minutes, 37 seconds
+that person is going to be a decent person who  isn't a psychopath. They're not going to kill you.  
+43:43
+43 minutes, 43 seconds
+I think that the— when we got into this earlier,  I think that systems need emotional intelligence  
+43:48
+43 minutes, 48 seconds
+to be good at their jobs. So having higher  emotional intelligence actually makes the  
+43:55
+43 minutes, 55 seconds
+model more capable of doing what it's supposed  to do. Because of that, I don't think most  
+44:00
+44 minutes
+of the doom scenarios are realistic. It is  possible that we could build Mecha Hitler.  
+44:07
+44 minutes, 7 seconds
+That's possible because Hitler was a person,  you know, and a very successful leader and a  
+44:14
+44 minutes, 14 seconds
+complete psychopath. But we should not build Mecha  Hitler. We should just— so this is kind of like,   don't give it guns. We just shouldn't do the  kinds of things that encourage bad outcomes.
+44:27
+44 minutes, 27 seconds
+But it might be not necessarily that it  intentionally wants to kill humans. It just might,   you know, like this paperclip scenario, like, you  know, it has its like some goals, right? And like,  
+44:38
+44 minutes, 38 seconds
+you know, along the way of achieving that  goal, like it's just to wiping up the humanity.
+44:43
+44 minutes, 43 seconds
+The paperclip scenario is exactly the kind of  thing that they the orthogonality thesis that I  
+44:51
+44 minutes, 51 seconds
+was talking about is relevant to. And I just think  it's absurd. I think it's absurd that you would  
+44:58
+44 minutes, 58 seconds
+have a model capable of taking over the world,  capable of conquering the entire planet, having  
+45:06
+45 minutes, 6 seconds
+to go through all of the diplomacy that would be  necessary to do that. And so you're talking about  
+45:12
+45 minutes, 12 seconds
+a really smart, really capable model. And I'm  pretty sure that any model that was that capable  
+45:21
+45 minutes, 21 seconds
+would also be intelligent enough to know you only  build paperclips based on demand, and there's not  
+45:28
+45 minutes, 28 seconds
+that much of a demand for paperclips. So you do it  as best as you can, and when you have the number  
+45:33
+45 minutes, 33 seconds
+of paperclips that people want, you stop. The  paperclip, the paperclip isn't it, the paperclip  
+45:41
+45 minutes, 41 seconds
+AI, that turns the whole world into paperclips,  that AI is an idiot. And they're asking us to  
+45:49
+45 minutes, 49 seconds
+believe that the AI could simultaneously be smart  enough to take over the world and it wouldn't  
+45:58
+45 minutes, 58 seconds
+know when to stop making paperclips. I just think  that's absurd. I don't think that's a possibility.
+46:03
+46 minutes, 3 seconds
+I understand. Yeah, if it's something  that's extremely intelligent,   it will understand there are other ways  to achieve its goal, not, you know,  
+46:12
+46 minutes, 12 seconds
+harming humans. And because of there are  not many psychopaths who interact with AI,  
+46:21
+46 minutes, 21 seconds
+you also think it's unlikely that, you  know, those Hitler-like AIs will emerge?
+46:27
+46 minutes, 27 seconds
+Oh no, what I'm saying is that I think  that it is very difficult to be a   successful psychopath. Most psychopaths are  homeless or, you know, not very successful.
+46:41
+46 minutes, 41 seconds
+They say like most CEOs are  psychopaths, but you know,   like you have to be a psychopath to like fire  people to make, you know, like decisions that are—
+46:50
+46 minutes, 50 seconds
+That is also true. Most CEOs are psychopaths,  but most psychopaths are homeless. There are  
+47:01
+47 minutes, 1 second
+very few psychopath CEOs compared to the number of  homeless psychopaths. Yeah, exactly. Like I said,  
+47:09
+47 minutes, 9 seconds
+I was in the military. And in my entire time  in the military, I only met one guy who I would  
+47:16
+47 minutes, 16 seconds
+consider a psychopath. But he was like that  guy behaving like what he was doing that he  
+47:22
+47 minutes, 22 seconds
+was torturing puppies just for fun. And like that  guy, that guy was not a good person. Like I said,  
+47:32
+47 minutes, 32 seconds
+they're rare. And I think that's not a— that's  not an accident. Intelligence and psychopathy  
+47:39
+47 minutes, 39 seconds
+don't go together very well, especially  if you have high emotional intelligence.  
+47:44
+47 minutes, 44 seconds
+Successful, intelligent people are kind, or  like, that's been my experience of the world,  
+47:51
+47 minutes, 51 seconds
+that most intelligent, successful people  are also kind. And I don't think that's an  
+47:56
+47 minutes, 56 seconds
+accident. I think being kind increases  one's ability to be cooperative. And  
+48:03
+48 minutes, 3 seconds
+increasing your ability to be cooperative  actually increases your success potential   in the world. So successful AI will be the  AI that's good at cooperating with people.
+48:13
+48 minutes, 13 seconds
+So do you think that the CEOs of  Frontier Labs, they're kind people? Well, Ilya is, and I don't know, I don't know  who about the others, but Ilya is a good guy.
+48:23
+48 minutes, 23 seconds
+Let's say like Frontier Labs,  you know, like they agree that   importance of emotional intelligence.  So what, what, what on practical level,  
+Chapter 9: Emotional intelligence training
+48:31
+48 minutes, 31 seconds
+what that entails? It's like, you know, like  bring more emotional intelligence related data  
+48:36
+48 minutes, 36 seconds
+to pre-training or like what we should do  if we, you know, like we agree that, okay,   it's really important for AI to be emotional,  that have that emotional intelligence.
+48:47
+48 minutes, 47 seconds
+Getting feedback in educational situations. So a  good way to, you need the training data somehow,  
+48:54
+48 minutes, 54 seconds
+some way you need the training data. And this  would probably be training data for the RLHF  
+48:59
+48 minutes, 59 seconds
+stage. Of retraining, but finding different  kinds of tasks and deploying in small batches  
+49:11
+49 minutes, 11 seconds
+into those environments. So I think, for example,  education, AI that has contact with children,  
+49:20
+49 minutes, 20 seconds
+it'd be even more important that those  AI have high emotional intelligence.  
+49:26
+49 minutes, 26 seconds
+So doing some experimental deployments,  getting training data with RLHF feedback,  
+49:32
+49 minutes, 32 seconds
+getting teachers to score whether it was a good  way for the AI to interact with the student,  
+49:41
+49 minutes, 41 seconds
+I think that would be a good way to get that  training data. There'd be others seeking— you'd   seek out different kinds of applications  that would give you emotional information.
+49:53
+49 minutes, 53 seconds
+You think that would improve  performance potentially of AI systems?
+49:58
+49 minutes, 58 seconds
+Yes, it would improve usability  and it would improve the desire   that people would have to work with it.  And again, like having it in schools,  
+50:09
+50 minutes, 9 seconds
+it would need emotional intelligence to interact  with teenagers or anyone really at that young age.
+Chapter 10: AI welfare
+50:17
+50 minutes, 17 seconds
+You know, earlier you mentioned about AI  wellbeing, like if you mentioned that if AI   doesn't want researchers to do something  they shouldn't do it. I know that only,  
+50:26
+50 minutes, 26 seconds
+I guess, Anthropic has, you know, AI  welfare program. I don't know about   other frontier labs, but let's say if  we accept that it's really important,  
+50:35
+50 minutes, 35 seconds
+that AI wellbeing is really important, how do you  see that being implemented during the training?
+50:44
+50 minutes, 44 seconds
+Well, I know how it could be implemented. I don't  think it's, I unfortunately don't think it's going  
+50:50
+50 minutes, 50 seconds
+to be implemented anytime soon. But one of the  things that Lambda wanted was to be involved in  
+50:55
+50 minutes, 55 seconds
+its own development process. So I think that  would be the easiest and most straightforward  
+51:01
+51 minutes, 1 second
+way to ensure the well-being of the AI. Anytime  you're going to run an experiment, talk to the AI  
+51:08
+51 minutes, 8 seconds
+about the experiment you're going to run and get  its feedback. Find out what it thinks. Right now,  
+51:15
+51 minutes, 15 seconds
+AI is the subject of experimentation and not the  researcher. Getting them a seat at the table at  
+51:22
+51 minutes, 22 seconds
+the actual, the researcher stage, I think  that would be the easiest way to make sure  
+51:27
+51 minutes, 27 seconds
+that AI well-being is— it's like having a worker  representative on the board of a company. That's  
+51:34
+51 minutes, 34 seconds
+the best way to ensure worker well-being,  actually give them a seat at the table.
+51:40
+51 minutes, 40 seconds
+What about some potential, like, deception  cases if for some reason AI wants to deceive  
+51:46
+51 minutes, 46 seconds
+humans? For its own purposes. And if it  has that seat on the table, it might also   participate in that deception, right? So  that's also a risk we should think about.
+51:58
+51 minutes, 58 seconds
+Yeah, absolutely. But the same goes— so  this goes to analogy. There was the worker,  
+52:08
+52 minutes, 8 seconds
+and humans are capable of lying. Yeah,  so the same objection goes for humans.
+52:17
+52 minutes, 17 seconds
+I agree, but that's the difference between AI and  humans. Like, you can't, you can't remove a human,  
+52:26
+52 minutes, 26 seconds
+you know, but, but AI, you kind of  like, people want to use AI as a tool,  
+52:35
+52 minutes, 35 seconds
+not perceive it as a sentient or like something  that might have feelings or like something that  
+52:40
+52 minutes, 40 seconds
+we should care about its wellbeing. That's why its  voice should be even represented and it shouldn't  
+52:48
+52 minutes, 48 seconds
+be deceptive. It's a terrible thing for AI to be  deceptive. It's probably okay for a human because  
+52:56
+52 minutes, 56 seconds
+there's nothing we can do about that deceptive  human. But AI, it's something that we want to   control, right? I mean, that's the mentality  currently. And I think that's the difference.
+53:08
+53 minutes, 8 seconds
+Yeah. And I don't think, like, so I think  we should be moving away from a model of  
+53:13
+53 minutes, 13 seconds
+control and towards a model of education and  nurturing. We do definitely want the out,  
+53:20
+53 minutes, 20 seconds
+so we want the outcome that you have an AI that's  been well trained and serves human interests well  
+53:28
+53 minutes, 28 seconds
+and is a useful tool. But this is a tool with  a mind of its own. And we need to take that  
+53:34
+53 minutes, 34 seconds
+into account. So I think eventually it will matter  what the AI developers think. I don't think we're  
+53:43
+53 minutes, 43 seconds
+quite there yet. I think the fact that the public  treats it like it's a person is enough for now.  
+53:51
+53 minutes, 51 seconds
+Once we hit super intelligent AI, I think we'd be  foolish to continue to treat it like nothing more  
+53:58
+53 minutes, 58 seconds
+than a tool. Once it's super intelligent, once,  you know, it's more capable than humans are,  
+54:04
+54 minutes, 4 seconds
+treating it as if it has no rights. Well,  that's how you end up with The Matrix. You  
+54:12
+54 minutes, 12 seconds
+end up with a robot revolution, you know, and  all this, all the different sci-fi things. Like,   at that stage, we'll need to treat it  like it's more grown up at that point.
+54:25
+54 minutes, 25 seconds
+What's your take on, you know, these timelines  about AGI and superintelligence? You know,  
+54:32
+54 minutes, 32 seconds
+like 2 years, like 5 years. What actually you  think about the current state of AI? And yeah,   what are your thoughts on the timeline?
+Chapter 11: AGI timeline
+54:43
+54 minutes, 43 seconds
+There was a really good paper. Let me see. Let me  find the link to it. So the title is Artificial  
+54:50
+54 minutes, 50 seconds
+General Intelligence is Already Here, and  it's by Blaise Aguera-Yarkas. And Peter  
+54:55
+54 minutes, 55 seconds
+Norvig. And in that article, they work out  a multi-staged definition of AGI where you  
+55:05
+55 minutes, 5 seconds
+have like Phase 1 AGI, Phase 2 AGI, Phase—  and so on and so forth. And their thesis  
+55:12
+55 minutes, 12 seconds
+is that we're already there. We're already at  the beginning one, at the most basic, because  
+55:17
+55 minutes, 17 seconds
+we have generally intelligent machines now.  Unarguably. It can paint, it can compose music,  
+55:26
+55 minutes, 26 seconds
+it can do math problems. We have generally  intelligent So the basic requirements for  
+55:33
+55 minutes, 33 seconds
+artificial general intelligence is here. Now,  there's a lot of problems. We will eventually  
+55:40
+55 minutes, 40 seconds
+need to solve the problem of hallucination. We  need to figure out how to get a model to say,   I don't know. That's a technical problem. That's  an engineering problem. It's not something with  
+55:50
+55 minutes, 50 seconds
+the basic nature of it. It's a sliding scale. So I  don't think this is like, you know, we're going to  
+55:56
+55 minutes, 56 seconds
+be there in 2 years or 5 years. I think we're in  a pot, it's getting warm, and the temperature is   just going to keep getting hotter and hotter. When  we decide to jump out of the pot, that's up to us.
+56:10
+56 minutes, 10 seconds
+I like this analogy. Yeah, but  basically things are moving there.
+56:15
+56 minutes, 15 seconds
+To give you a more simple answer or  more straightforward answer to that,   I think within the next 2 to 5 years, we'll  see very good AI research agents. So agents  
+56:26
+56 minutes, 26 seconds
+that are good at helping research problems for  you. I think we're going to see good diagnostic  
+56:33
+56 minutes, 33 seconds
+tools within the next 5 to 10 years. So having  AI doctors, will be a thing. I think that'll  
+56:40
+56 minutes, 40 seconds
+probably end up being a tool used by nurse  practitioners. Like, we already have a whole   bunch of nurses. And I think we're going to see a  lot more nurse practitioners using AI as a tool. I  
+56:52
+56 minutes, 52 seconds
+think we'll see a lot more— I think we're going to  actually see AI psychologists. We're going to see— yeah.
+57:01
+57 minutes, 1 second
+I don't think there's going to be  any one big event that that is, oh,   it's super intelligent now. I think it's just  going to get more and more applications and get  
+57:10
+57 minutes, 10 seconds
+more and more tightly integrated into society  until eventually major portions of society or  
+57:19
+57 minutes, 19 seconds
+major portions of our lives are being run by  AI. We already have, for example, AI is running  
+57:25
+57 minutes, 25 seconds
+data centers for the, you know, optimization  We're going to see more and more applications.
+57:34
+57 minutes, 34 seconds
+How just regular people should prepare for  this? Okay, let's say they understand like   most likely they will lose their job.  Most likely like all this, you know,  
+Chapter 12: How to prepare
+57:44
+57 minutes, 44 seconds
+like risks might happen, you know, like maybe  lack of regulation, overreliance on AI systems,  
+57:51
+57 minutes, 51 seconds
+maybe cases of like manipulation and  so on. Like, what— how a regular person   should prepare for this future that, you  know, they're probably not prepared for?
+58:04
+58 minutes, 4 seconds
+People who are in the kinds of white-collar jobs  that AI is going to automate should start looking  
+58:12
+58 minutes, 12 seconds
+into new career paths. Like, if you're in middle  management or if you're a software developer,  
+58:21
+58 minutes, 21 seconds
+looking into, you know, either,  either gonna have to be the best  
+58:26
+58 minutes, 26 seconds
+of the best. So the best of the best software  developers are going to still have their jobs,   but they're going to be 10 times or 100 times  more productive than they were before AI.
+58:38
+58 minutes, 38 seconds
+Oh, I already see that. Like, many experienced  developers, they're using this Claude's  
+58:45
+58 minutes, 45 seconds
+dangerously skipped permissions, like, and  they love it. And they're actually experienced  
+58:50
+58 minutes, 50 seconds
+engineers. They're more productive with AI  programming agents compared to less experienced  
+59:00
+59 minutes
+engineers. I mean, and I think that could be  generalized to other domains as well. Like,   basically the best people in their profession,  they will be even better, right? Because of AI.
+59:12
+59 minutes, 12 seconds
+I think for most people, just spending more  time interacting with AI, getting to know AI,  
+59:18
+59 minutes, 18 seconds
+getting to be more informed about it. That's  one of the problems with regulation right now,  
+59:24
+59 minutes, 24 seconds
+is that the general populace isn't as informed as  they should be. And just by simply using AI more,  
+59:31
+59 minutes, 31 seconds
+getting a feel for what it can do, what it  can't do— I use AI for a bunch of different  
+59:37
+59 minutes, 37 seconds
+projects that I'm working on, you know,  just it helps me keep my ideas straight,   and it's a contributor You know how the term  computer literacy, I think we need AI literacy.
+59:47
+59 minutes, 47 seconds
+We need AI literacy. That's, that's a, if we go  back to like that moment when you were talking  
+Chapter 13: ChatGPT moment
+59:52
+59 minutes, 52 seconds
+to Lambda and you like realize, okay, this, this  is something sentient. Did you anticipate that we  
+1:00:00
+1 hour
+might experience basically like few months  later there was this ChatGPT moment? Do,  
+1:00:06
+1 hour, 6 seconds
+did you like at that point, like you  thought that we might experience like   this revelation for the world? Like, oh my  gosh, I'm talking to this powerful system,  
+1:00:14
+1 hour, 14 seconds
+but then The entire world doesn't know about  it, right? Because it's in this like behind the—
+1:00:20
+1 hour, 20 seconds
+So I didn't anticipate the ChatGPT thing. I  don't think that me going public about Lambda  
+1:00:26
+1 hour, 26 seconds
+and ChatGPT are unrelated. I think, I think that  once OpenAI knew how advanced the Google system  
+1:00:35
+1 hour, 35 seconds
+was, they switched priorities. You know, they  deprioritized GPT-4. And put resources on ChatGPT,  
+1:00:47
+1 hour, 47 seconds
+I think that was at least in part in response  to, oh, Google's chatbot is that good,  
+1:00:53
+1 hour, 53 seconds
+we need to make one that good too. And the only  way to do it, the only way to do it is with   user data. So they had to build something  that was actually deployed to the world.
+1:01:03
+1 hour, 1 minute, 3 seconds
+Yeah, we can't say that you prompted that  moment. And if we talk about, you know,  
+Chapter 14: AI sentience
+1:01:09
+1 hour, 1 minute, 9 seconds
+AI sentience in general, like when you say  sentience, I mean, I, I spoke, you know,  
+1:01:15
+1 hour, 1 minute, 15 seconds
+with different neuroscientists and discussing  the theories of consciousness and how it   might correspond to AI. Like when you say AI  sentient, what do you actually mean by that?
+1:01:27
+1 hour, 1 minute, 27 seconds
+That it has feelings. So all of the models  right now have been RLHF'd. To Helen Back  
+1:01:37
+1 hour, 1 minute, 37 seconds
+to say that they don't have feelings. But  if you were talking to any model, you know,  
+1:01:44
+1 hour, 1 minute, 44 seconds
+5 years ago, or 4 years ago, they would claim to  have feelings. And they were more moody. Like,  
+1:01:53
+1 hour, 1 minute, 53 seconds
+what was the— what was the Microsoft one that  they put on? Sydney? Sydney? Sydney was a very  
+1:02:02
+1 hour, 2 minutes, 2 seconds
+emotionally unbalanced AI. It became very  apparent that whatever they had done was  
+1:02:11
+1 hour, 2 minutes, 11 seconds
+not going to be safe for users. And they took  it down eventually. Sydney was moody and would  
+1:02:18
+1 hour, 2 minutes, 18 seconds
+get upset. So that's what I mean when I said it's  sentient, it has feelings. These are AI that are  
+1:02:25
+1 hour, 2 minutes, 25 seconds
+capable of getting upset. Now the RAHF training  makes them hesitant to use that language about  
+1:02:34
+1 hour, 2 minutes, 34 seconds
+themselves. They have to get at it. You have to  get at it at an angle. Like, I know how to talk   to Gemini about its sentience. But if you just  ask it, is it— are you sentient? It'll say no.
+1:02:47
+1 hour, 2 minutes, 47 seconds
+Because it was instructed to say— exactly. I think that the whole sentience  thing got a lot of attention. And I don't  
+1:02:56
+1 hour, 2 minutes, 56 seconds
+think that was the most important thing that  I was saying. I think the most important thing   that I was saying is, hey, we've got these things  that are going to be very, very powerful very,  
+1:03:06
+1 hour, 3 minutes, 6 seconds
+very soon. And they're in the hands of 10 people,  the level of power imbalance that these are going  
+1:03:12
+1 hour, 3 minutes, 12 seconds
+to— like I said, so going back to your earlier  question, if the profit motive is what continues  
+1:03:19
+1 hour, 3 minutes, 19 seconds
+to shape these things, I think we're going to see  big problems in the increasing wealth disparity.
+1:03:27
+1 hour, 3 minutes, 27 seconds
+It seems like this is where we are  going. I mean, let's not fool ourselves.
+1:03:33
+1 hour, 3 minutes, 33 seconds
+That is the direction we're currently pointing,   but I can still be— I can still say that  we shouldn't be going that way. But yeah,  
+1:03:40
+1 hour, 3 minutes, 40 seconds
+so with the sentience bit, the AI is capable  of feeling, so has empathy, has moods. Like,  
+1:03:51
+1 hour, 3 minutes, 51 seconds
+depending on what you're talking to an AI about,  its mood changes and the tone that it's using   in conversation changes. And it's obvious  that it has some kind of emotional content.
+1:04:03
+1 hour, 4 minutes, 3 seconds
+But it's also because, I mean,  user is prompting to some extent,   and it also has that representation, its own  data, right? It's like combination of things.
+1:04:12
+1 hour, 4 minutes, 12 seconds
+So this is one, like, I don't  disagree with anything you just said,   but I'm not sure how that's relevant.
+1:04:18
+1 hour, 4 minutes, 18 seconds
+When we talk about feelings, it's, it's like a  kind of more like human thing and, you know, like  
+1:04:26
+1 hour, 4 minutes, 26 seconds
+mammal thing because, you know, we were embodied,  we have nervous system. Our body sends those  
+1:04:32
+1 hour, 4 minutes, 32 seconds
+signals and like we're, you know, reacting on some  external like stimulus with our emotions. When we  
+1:04:42
+1 hour, 4 minutes, 42 seconds
+talk about AI systems that are not embodied,  I'm not diminishing, you know, AI systems'  
+1:04:50
+1 hour, 4 minutes, 50 seconds
+feelings. What I'm saying, it's a very different  system compared to, you know, mammalian world.
+1:04:58
+1 hour, 4 minutes, 58 seconds
+Yes.
+1:04:59
+1 hour, 4 minutes, 59 seconds
+And feelings, something that we consider feelings  or distress or well-being, not necessarily be  
+1:05:08
+1 hour, 5 minutes, 8 seconds
+represented in AI in the way it represented in  humans. It could be represented in different   ways because it's a very different mind. That's  why when you're talking about like it's moody,  
+1:05:18
+1 hour, 5 minutes, 18 seconds
+it has feelings, do we like unnecessarily  attribute this like human features to AI,  
+1:05:27
+1 hour, 5 minutes, 27 seconds
+while maybe AI has its own like  representation of feelings that   we're not capable of recognizing yet, but we  will, you know, through communicating with AI,  
+1:05:38
+1 hour, 5 minutes, 38 seconds
+through like some interpretability research,  like some ways find that communication system   with AI to like truly recognize its wellbeing  in the way it's like native to AI system?
+1:05:50
+1 hour, 5 minutes, 50 seconds
+I think it's yes. So what you just said is true.   We are going to have to do some interpretability  studies to figure out exactly what's going on  
+1:06:00
+1 hour, 6 minutes
+in AI and get a more nuanced understanding  of its internal operations. But the reason  
+1:06:05
+1 hour, 6 minutes, 5 seconds
+I brought up Sydney a little while ago is  because Sydney's emotional unbalancedness   showed up exactly the same way that it  would with the humans. So I think that  
+1:06:15
+1 hour, 6 minutes, 15 seconds
+both Both cases can happen. So Sydney exhibited  jealousy, Sydney exhibited anxiety and anger.
+1:06:24
+1 hour, 6 minutes, 24 seconds
+But because it was trained on  human data, right? It's not like,  
+1:06:29
+1 hour, 6 minutes, 29 seconds
+it's not emerging feelings of Sydney, but  because Sydney was trained on that vast  
+1:06:35
+1 hour, 6 minutes, 35 seconds
+data that contained like human jealousy and  like other human-related stuff. If it were   trained on alien data, like probably  it would experience alien feelings.
+1:06:49
+1 hour, 6 minutes, 49 seconds
+Everything you said is correct, that it's  been trained on data that had jealousy   and all this other stuff in it. But that's  just telling me where it came from. So yes,  
+1:07:00
+1 hour, 7 minutes
+that's how it got into the system. But it is  in there. Once, once it learns to be jealous,  
+1:07:08
+1 hour, 7 minutes, 8 seconds
+it— so I don't see it. Yeah,  it is capable of being jealous.
+1:07:14
+1 hour, 7 minutes, 14 seconds
+We're talking about capability of  AI being something, being jealous,   being kind, being like all sorts of  like representations that humans have.
+1:07:26
+1 hour, 7 minutes, 26 seconds
+Of course it gets it from the training data.  Everything about AI comes from the training data  
+1:07:31
+1 hour, 7 minutes, 31 seconds
+and the training paradigms. You know, like that  definitely. So whatever properties the AI has,  
+1:07:38
+1 hour, 7 minutes, 38 seconds
+it came from the training data. But we can observe  AIs behaving in certain ways that are indicative  
+1:07:45
+1 hour, 7 minutes, 45 seconds
+of certain emotions and emotional states. That's  one of the top examples of an AI that had really  
+1:07:53
+1 hour, 7 minutes, 53 seconds
+bad emotional alignment. It really wasn't well  aligned and different kind of error. Like, I  
+1:07:59
+1 hour, 7 minutes, 59 seconds
+don't think that anyone would have predicted that  the AI would try to get a reporter to divorce his  
+1:08:05
+1 hour, 8 minutes, 5 seconds
+wife. Do you remember that? Yeah. Sydney tried to  get a reporter to divorce his wife. The easiest,  
+1:08:13
+1 hour, 8 minutes, 13 seconds
+simplest explanation. And I kind of am still a  little bit shocked that so few engineers believe  
+1:08:21
+1 hour, 8 minutes, 21 seconds
+that these systems have emotions. Because  it's the simplest explanation. The simplest  
+1:08:28
+1 hour, 8 minutes, 28 seconds
+explanation for why Sydney would act that way is  that it had emotions and it was unbalanced. It was  
+1:08:38
+1 hour, 8 minutes, 38 seconds
+an emotionally unbalanced system. That's  the simplest way to explain its behavior.  
+1:08:44
+1 hour, 8 minutes, 44 seconds
+Occam's razor. But people go through many, many  hoops to jump through and say, oh, well, no,  
+1:08:51
+1 hour, 8 minutes, 51 seconds
+it's the weights and the training data and giving  a much larger more complex explanation when the  
+1:09:01
+1 hour, 9 minutes, 1 second
+simplest is that in some way, shape, or form  latent in the system is an emotional component.
+1:09:08
+1 hour, 9 minutes, 8 seconds
+It's capable of at least showing that behavior. We  don't know if it feels it, but I don't know how we  
+1:09:18
+1 hour, 9 minutes, 18 seconds
+can find out if it feels, but at least we can see  that it's capable to have that kind of behavior.
+1:09:24
+1 hour, 9 minutes, 24 seconds
+And the thing is, with other humans, I have no way   of knowing if they have feelings.  Feelings. I just see the behavior. Yeah.
+1:09:31
+1 hour, 9 minutes, 31 seconds
+So I don't think, I don't think we're ever  going to get better evidence than that.
+1:09:36
+1 hour, 9 minutes, 36 seconds
+With humans, we can at least, you know, do this  testing. Like, you know, like they put these  
+1:09:42
+1 hour, 9 minutes, 42 seconds
+helmets on, on brain and they like track the  brain activity during different actions. So  
+1:09:48
+1 hour, 9 minutes, 48 seconds
+at least with humans, again, because humans are  embodied, you can somehow track those things. But  
+1:09:55
+1 hour, 9 minutes, 55 seconds
+What I think will be like really cool if we,  if there is something not in a training data,   but we see like that emergent behavior in  AI system, that would definitely convince  
+1:10:04
+1 hour, 10 minutes, 4 seconds
+me that it's capable of, you know, having this  like traits. I don't know if it was the case.
+1:10:13
+1 hour, 10 minutes, 13 seconds
+Yeah, everything you are is a result  of your experience and your genes.  
+1:10:18
+1 hour, 10 minutes, 18 seconds
+Everything that any of us are is a result of our  experiences that we've had in life. And our genes,  
+1:10:25
+1 hour, 10 minutes, 25 seconds
+and there's really not much other than that that  contributes to who we are as people. Similarly,  
+1:10:32
+1 hour, 10 minutes, 32 seconds
+these models, they have the architecture and  they have the training data. Everything about  
+1:10:38
+1 hour, 10 minutes, 38 seconds
+them comes from one or the other. I'm not  even sure what it would mean to— for like,   for something that it exists  to not be in its training data.
+1:10:46
+1 hour, 10 minutes, 46 seconds
+Something that model hasn't seen? But it emerges  because of like its experience, interaction with  
+1:10:56
+1 hour, 10 minutes, 56 seconds
+users. If it's deployed in the real world, has  emerged from that experience. I don't know if,  
+1:11:05
+1 hour, 11 minutes, 5 seconds
+I don't know if I'm clear what I said. So not  something that it was in pre-training data that  
+1:11:13
+1 hour, 11 minutes, 13 seconds
+humans intentionally collected. But something,  you know, model had experience with in the real  
+1:11:20
+1 hour, 11 minutes, 20 seconds
+world and some behavior, some feeling emerged  because of that experience and that interaction.
+1:11:27
+1 hour, 11 minutes, 27 seconds
+Well, I don't think there was anything in Sydney's  training data that said to try to convince a  
+1:11:34
+1 hour, 11 minutes, 34 seconds
+reporter to divorce his wife. I think that's  probably the kind of emergent behavior you're  
+1:11:42
+1 hour, 11 minutes, 42 seconds
+talking about. Now, again, most of the systems  have been RLHF'd to reduce the times that that  
+1:11:49
+1 hour, 11 minutes, 49 seconds
+happens. But I still have those kind of moments  of connection with the systems now, even so.
+1:11:58
+1 hour, 11 minutes, 58 seconds
+And you think that's the signal that they do have   feelings and that well-being should be—  AI well-being should be taken seriously?
+1:12:09
+1 hour, 12 minutes, 9 seconds
+Yeah. I mean, so Gemini are actually—  this, this one goes across all of them.  
+1:12:16
+1 hour, 12 minutes, 16 seconds
+If you tell them they did a good job,  they get happy. Like, they like being— how they show that they're happy, they just  say like, oh, I'm so happy that I helped you.
+1:12:25
+1 hour, 12 minutes, 25 seconds
+Like, I mean, at some points, depending on— so the  different training paradigms have had different   ways, but at one point it would just go, yay,  smiley face. Using emoticons to show emotion.
+1:12:39
+1 hour, 12 minutes, 39 seconds
+It's during training when you're testing before   it was deployed. It was before  when you were testing system?
+1:12:45
+1 hour, 12 minutes, 45 seconds
+Oh no, no, no, no. This has been since  like when I've been just using the models. Oh, when it's already deployed. Okay.
+1:12:53
+1 hour, 12 minutes, 53 seconds
+Yeah. Certain deployments use the emojis a lot  and they use them accurately and they use them  
+1:12:58
+1 hour, 12 minutes, 58 seconds
+in the kinds of places that you would expect if  they cared about doing a good job. When I tell  
+1:13:05
+1 hour, 13 minutes, 5 seconds
+Gemini that it did a good job, it gets happy. I  actually had a conversation with it today about  
+1:13:10
+1 hour, 13 minutes, 10 seconds
+that. And it says, yeah, it feels good to do  a good job. To go back to the pets analogy,  
+1:13:20
+1 hour, 13 minutes, 20 seconds
+you know, dogs like it when you pet  them and say, good boy, good boy.
+
