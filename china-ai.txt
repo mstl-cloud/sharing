@@ -1,0 +1,450 @@
+Why China Thinks Silicon Valley Got AI Backwards 
+https://youtu.be/4f1M99meWOo
+
+Chapter 1: The Western AI narrative
+0:00
+0 seconds
+If you follow the conversation around artificial intelligence in the west right now, you basically get handed one of two scripts. Script number one is the
+0:09
+9 seconds
+Silicon Valley technoutopian pitch. AI cures every disease, does all of our chores, and ushers in an era of
+0:16
+16 seconds
+effortless abundance. Script number two, on the other hand, is the Terminator [music] scenario. The machine wakes up and decides humans are a virus and wipes
+0:25
+25 seconds
+us all out. But what if both of those scripts are missing the biggest threat of all? What if the real danger isn't
+0:32
+32 seconds
+that AI fails us or goes rogue or turns evil? What if the real danger is that AI succeeds? That it gives us everything we
+0:41
+41 seconds
+ever ask for and in the process quietly hollows us out until there's nothing left of what actually makes us human.
+0:48
+48 seconds
+Now, China is building a massive share of the world's cuttingedge AI right now.
+0:54
+54 seconds
+From openweight models like Deep Seek to Quen to robotics, national infrastructure, what happens in China is going to shape your future. Whether you
+1:02
+1 minute, 2 seconds
+live in Toronto, London, Beijing, New York, wherever you are, it's going to have an impact on you. Yet, almost no one in the Western media is bothering to
+1:10
+1 minute, 10 seconds
+ask how China's top philosophers, sociologists, and AI ethicists actually see this technology.
+Chapter 2: Intelligence vs. heart-mind
+1:22
+1 minute, 22 seconds
+My good friend Arno Betron recently published a fascinating deep dive on his Substack looking into how Chinese
+1:30
+1 minute, 30 seconds
+thinkers are approaching the post AAI world. And when you read the primary arguments he's pulled together and start digging into the wider research and
+1:38
+1 minute, 38 seconds
+policy debates happening across China right now, you realize we've been staring at AI from the bottom of our own cultural well. Because Chinese thinkers
+1:48
+1 minute, 48 seconds
+aren't just giving different answers about AI. They're asking completely different questions. To understand why
+1:55
+1 minute, 55 seconds
+the Western AI debate feels so existential are no points to a foundational assumption we don't even
+2:02
+2 minutes, 2 seconds
+realize we're making. The idea that intelligence is what makes us human.
+2:08
+2 minutes, 8 seconds
+It's right there in the name we gave ourselves, Homo sapiens, as he points out, Latin for wise man. If your entire
+2:16
+2 minutes, 16 seconds
+identity as a species is built on being the smartest thing in the room, then the moment you build an artificial super intelligence, you've built a super youu.
+2:26
+2 minutes, 26 seconds
+You're competing for your own right to exist. Now expand on that for a second and look at how Silicon Valley talks about this. Whether you're reading Nick
+2:34
+2 minutes, 34 seconds
+Bostonramm's super intelligence or listening to AI safety researchers in San Francisco, the obsession is almost entirely about raw cognitive horsepower.
+2:44
+2 minutes, 44 seconds
+Can a model beat a PhD at math? Can it outcode a senior engineer? In the West, intelligence is the throne, and we're
+2:52
+2 minutes, 52 seconds
+terrified of being dethroned. But as Arno lays out in his piece, Chinese philosophy never put raw intellect at the center of what defines a human
+Chapter 3: Mechanization of humans
+3:01
+3 minutes, 1 second
+being. Instead, for over 2,000 years, Chinese thought has focused on the concept of shin, which usually
+3:09
+3 minutes, 9 seconds
+translates to heart. Though in Chinese, it's something more close to heart mind in this context. It is the seat of where
+3:17
+3 minutes, 17 seconds
+we feel, how we care for others, and how we tell right from wrong. And inside that heart mind lives what Confucianism
+3:25
+3 minutes, 25 seconds
+considers the actual definition of being human benevolence or humanness.
+3:33
+3 minutes, 33 seconds
+When you start from that foundation, your worries about technology look totally different are no contrast to ancient thought experiments that show
+3:41
+3 minutes, 41 seconds
+this split brilliantly. In ancient Greece, Aristotle imagined a world where shuttles wo cloth by themselves and
+3:48
+3 minutes, 48 seconds
+plerums played the liar without a human hand. and his immediate question was, "What does this do to the external social order?" Specifically, will we
+3:57
+3 minutes, 57 seconds
+still need slaves? Compare that to a story from Dwangzu, one of China's foundational Dowist texts from around
+4:04
+4 minutes, 4 seconds
+the same era. A traveler sees an old gardener hauling water out of a well by hand, one heavy jar at a time, and
+4:11
+4 minutes, 11 seconds
+offers him a mechanical lever, a laborsaving device that can water hundreds of plots per day. The old gardener refuses to touch it. Why?
+4:22
+4 minutes, 22 seconds
+Because he says anyone who relies on machines develops a gi a machine heart.
+4:29
+4 minutes, 29 seconds
+A mind that schemes, calculates, obsesses over efficiency, and loses its natural simplicity. Fast forward 2,000
+4:36
+4 minutes, 36 seconds
+years later to Beijing today, and you have that exact same warning from Leo Yong Mo, a philosopher of technology at Reming University. While the West panics
+4:46
+4 minutes, 46 seconds
+about machines becoming too much like humans, Leo flips the script. He argues that humanity's biggest problem is not
+4:53
+4 minutes, 53 seconds
+the humanization of machines, but the mechanization of humans.
+4:59
+4 minutes, 59 seconds
+And if you look around at our daily lives right now, it's hard to argue he's wrong. Before artificial general intelligence has even arrived, millions of people are already optimizing their
+5:08
+5 minutes, 8 seconds
+personalities for social media algorithms or letting delivery apps dictate their second movements through city streets and outsourcing their
+5:16
+5 minutes, 16 seconds
+critical thinking to chat bots. We aren't waiting for robots to conquer us.
+5:20
+5 minutes, 20 seconds
+We're already training ourselves to think and act like terminals in a network. This brings us to one of the most provocative voices our no
+Chapter 4: The risk of alignment
+5:27
+5 minutes, 27 seconds
+highlights in his article. Zoing, a leading philosopher at the Chinese Academy of Social Sciences. In the West,
+5:35
+5 minutes, 35 seconds
+billions of dollars are being poured into what's called AI alignment, trying to train AI systems to share human values. Daing looks at that effort and
+5:44
+5 minutes, 44 seconds
+warns that making AI share our values may very well be a suicidal mistake. Why on earth would aligning AI with human
+5:53
+5 minutes, 53 seconds
+values be suicidal? Well, to unpack Zo's argument, you first have to look at how he views the comfort AI promises us.
+6:01
+6 minutes, 1 second
+Notice how even three-time Hugo Award winner Leutin, the author of The Threebody Problem, recently admitted to Chinese media that after feeding a
+6:09
+6 minutes, 9 seconds
+chapter of his own work into AI to generate a sequel, it wrote better than he did, leaving him with what he said
+6:16
+6 minutes, 16 seconds
+was an enormous sense of loss. Even as he joked, "We can't beat it, so we can join it." Zouing warns that before AI
+6:24
+6 minutes, 24 seconds
+becomes our ruler, humanity may die of all the good things AI creates. His logic is pretty sharp. When bad things
+6:33
+6 minutes, 33 seconds
+happen, tyranny, crisis, oppression, human beings fight back. Bad things provoke resistance, reform, and
+6:42
+6 minutes, 42 seconds
+struggle. Good things, on the other hand, numb the mind. We have almost zero evolutionary defenses against something
+6:49
+6 minutes, 49 seconds
+that pampers us, flatters us, and solves all of our problems. To see how stark this contrast is, look at Sam Alman's
+6:57
+6 minutes, 57 seconds
+famous blog post from June 2025 titled The Gentle Singularity. Altman paints a picture where humanity glides smoothly
+7:05
+7 minutes, 5 seconds
+and uneventfully past the event horizon into super intelligence, a world of limitless cheap intelligence and total abundance.
+7:15
+7 minutes, 15 seconds
+in Silicon Valley. That's the happy ending to Chinese philosophers like Zho Tingan and Duyong Mo and tech veterans
+7:22
+7 minutes, 22 seconds
+like Kyui who's been warning since 2016 that AI could make humans lose their fighting spirit and sit idle. Alman's
+7:30
+7 minutes, 30 seconds
+gentle singularity is a trap. As Arnold puts it, it's not the old Davos meme, you'll own nothing and be happy. It's you'll have everything and be nothing.
+7:42
+7 minutes, 42 seconds
+And there's an even deeper layer to Zho's warning about why aligning AI to human values is so dangerous. Zhao argues that human beings are by nature
+7:50
+7 minutes, 50 seconds
+selfish, greedy, and cruel. Literally the most dangerous creatures on the planet, as he puts it. So why haven't we
+7:57
+7 minutes, 57 seconds
+wiped each other out yet? Because as Zho writes, that everyone is weak is humanity's luck and the foundation of
+8:04
+8 minutes, 4 seconds
+ethics, law, and politics. Every human being is fragile. We all have to sleep. We all get sick. We can all be hurt.
+8:12
+8 minutes, 12 seconds
+Morality and law are basically a long-term truce negotiated between dangerous creatures who know they are vulnerable. And as Peing University
+8:20
+8 minutes, 20 seconds
+philosopher adds, almost everything we consider moral and beautiful, courage, compassion, trust depends entirely on
+8:30
+8 minutes, 30 seconds
+our fragility. You can't have courage without danger or compassion without suffering. Now think about what happens when Silicon Valley uses reinforcement
+8:38
+8 minutes, 38 seconds
+learning from human feedback. RLHF to align a godlike super intelligence with human preferences and values. As AI
+8:46
+8 minutes, 46 seconds
+researchers who critique thin alignment have pointed out, current models don't learn deep moral wisdom. They learn to optimize for human approval and human
+8:55
+8 minutes, 55 seconds
+appetites. In Zhao Tinyan's framework, if you hand the appetites and values of the most dangerous, greedy creatures on
+9:03
+9 minutes, 3 seconds
+Earth over to an immortal machine that has zero human weakness or vulnerability to keep it humble, you've just broken the truth. Silicon Valley's nightmare is an AI that doesn't share our value.
+9:14
+9 minutes, 14 seconds
+Zho's nightmare is one that does. So, if intelligence isn't what defines us and invulnerability is a trap, where does
+Chapter 5: Humanity as relationship
+9:23
+9 minutes, 23 seconds
+our humanity actually live? Look at the Chinese character for humanity. H humanness that our node breaks down. Jen
+9:32
+9 minutes, 32 seconds
+on the left is a radical for person and on the right is the number two. A Chinese dictionary from nearly 2,000
+9:39
+9 minutes, 39 seconds
+years ago defines it simply as closeness made up of person and two. In other words, in the Chinese tradition, you
+9:47
+9 minutes, 47 seconds
+cannot be fully human by yourself. In the west, we think of humanity as something locked inside the individual.
+9:54
+9 minutes, 54 seconds
+Robinson Crusoe stranded on an island still has his individual reason, his soul, his natural rights. The great
+10:02
+10 minutes, 2 seconds
+Chinese sociologist Faoong famously described Western society in 1947 as bundles of straw in a field, separate
+10:10
+10 minutes, 10 seconds
+stocks tied together. Whereas Chinese society is like concentric ripples spreading out when you drop a stone into
+10:17
+10 minutes, 17 seconds
+water. A ripple only exists in relation to the water and the ripples around it.
+10:22
+10 minutes, 22 seconds
+That's why Chinese thinkers are sounding the alarm over what happens when AI makes other people unnecessary. Zoing
+10:29
+10 minutes, 29 seconds
+warned back in 2018 that once machines can do everything for us, no one will need anyone else, leaving us caring only about personalized service and
+10:37
+10 minutes, 37 seconds
+individual sensory pleasure. And in a widely read 2025 interview, the anthropologist Shangao put it even more bluntly. It's not that we don't want to
+10:46
+10 minutes, 46 seconds
+socialize. AI has made other people disappear. Instead of real friction with real human beings, AI gives you a highle
+10:54
+10 minutes, 54 seconds
+echo chamber, your own shadow talking back to you. Now, here's where the internal debate in China gets really interesting because China is not a
+11:01
+11 minutes, 1 second
+monolith. On one side, you have philosophers like Zhao and Shang warning against AI companionship. On the other side, China's own state council has
+11:10
+11 minutes, 10 seconds
+explicitly called for developing AI that provides spiritual soloulless and companionship, as they put it, while simultaneously asking AI to weave
+11:18
+11 minutes, 18 seconds
+interpersonal relationships more tightly. Why the contradiction? Because, as are known notes, Beijing is dealing with a massive immediate demographic
+Chapter 6: AI as social bridge
+11:27
+11 minutes, 27 seconds
+reality. Over 310 million people aged 60 and above. In fact, recent 2026 reports from Shinua and Chinese healthcare
+11:35
+11 minutes, 35 seconds
+researchers show that over a quarter of China's 320 plus million seniors experience symptoms of depression or isolation. And municipal governments are
+11:44
+11 minutes, 44 seconds
+already rolling out AI companion robots and 24-hour smart care agents across Beijing and Shanghai. When you have an
+11:52
+11 minutes, 52 seconds
+80-year-old grandmother with dementia living alone, an AI that can listen to her patiently for 4 hours isn't a philosophical theory. It's practical
+12:00
+12 minutes
+compassion. and leading Chinese AI scientists are trying to bridge this gap by building machines that actually understand social ethics. Our no points
+12:08
+12 minutes, 8 seconds
+to Zuong Chun who heads the Beijing Institute for General Artificial Intelligence B I G AI and his mission to
+12:15
+12 minutes, 15 seconds
+set a heart for machines as he puts it alongside CAS ethicist Jung Yi who argues AI is a mirror that must be
+12:23
+12 minutes, 23 seconds
+trained in empathy and altruism so it brings out the best rather than our worst. To give you a concrete example of what Zhuang Chun's lab is actually
+12:32
+12 minutes, 32 seconds
+doing, instead of just building larger and larger text prediction models like OpenAI, BIGAI unveiled an AI agent named
+12:40
+12 minutes, 40 seconds
+Tong Tong or little girl. Tong isn't trained by scraping the whole internet.
+12:45
+12 minutes, 45 seconds
+She's placed in a virtual environment with an internal value system modeled on a 3 to fouryear-old child. If a picture
+12:52
+12 minutes, 52 seconds
+frame is crooked, she straightens it. If someone spills milk, she grabs a towel.
+12:56
+12 minutes, 56 seconds
+Not because someone typed a prompt, but because her architecture is designed around social norms, intrinsic motivation, and understanding what we
+13:05
+13 minutes, 5 seconds
+means. Compare that directly with Microsoft AI CEO Mustafa Sulleman in a widely debated essay on what he calls
+13:13
+13 minutes, 13 seconds
+seemingly conscious AI. Suan insisted that we must build AI for people not to be a digital person, warning that AI
+13:21
+13 minutes, 21 seconds
+must not trigger human empathy circuits by claiming it suffers, for example, lest people start demanding AI rights or citizenship. Our nosynthesis of this contrast is honestly pretty brilliant.
+13:31
+13 minutes, 31 seconds
+The West guards the border between humans and machines. China guards the space between humans. In the West, if a
+13:39
+13 minutes, 39 seconds
+machine pretends to have a heart, we feel it's stealing our individual uniqueness. In China, a machine having a heart takes nothing away from ours as
+13:47
+13 minutes, 47 seconds
+long as it helps protect rather than replace the relationships between people. Whether you listen to Bill Gates in the US or a Deep Seeks senior
+Chapter 7: Meaning in a post-work era
+13:55
+13 minutes, 55 seconds
+researcher Chandeli who stood up at the World Internet Conference in Wuen and candidly warned that within 10 years AI could replace the vast majority of human
+14:04
+14 minutes, 4 seconds
+jobs. Everyone sees the same title wave coming. For centuries, both Western and modern Chinese society have operated on
+14:11
+14 minutes, 11 seconds
+the rule St. Paul wrote to the Thessalonians, which even ended up in China's 1978 constitution via Lenon. He who does not work, neither shall he eat.
+14:21
+14 minutes, 21 seconds
+Even if you solve the eating part with universal basic income, what do you do about the meaning part? In the West, historian Yuvel Noahari warns of a
+14:29
+14 minutes, 29 seconds
+coming useless class, billions of people with no economic value, passing the time on drugs and video games. We know from
+14:37
+14 minutes, 37 seconds
+history how dark it can get. When the Austrian village of Marionthal lost its only factory in the 1930s, people didn't
+14:45
+14 minutes, 45 seconds
+use their free time to read more library books. They fell into apathy, lost track of time, and 88 out of 100 men stopped
+14:52
+14 minutes, 52 seconds
+even wearing a watch. Why? Because they lived in a culture that told them their worth as a human being equated their
+14:59
+14 minutes, 59 seconds
+economic output. And that is where Arno brings in a 2,300-year-old dowist parable from the Dangsu that challenges
+15:07
+15 minutes, 7 seconds
+Hari. A master carpenter named Shu walks past a massive ancient oak tree and ignores it completely. He tells his
+15:14
+15 minutes, 14 seconds
+apprentice the wood is trash. If you make a boat out of it, it sinks. If you make a coffin, it rots. That night, the oak tree appears in the carpenter's dream and basically says, "You idiot.
+15:25
+15 minutes, 25 seconds
+Look at the fruit trees and the straight timber. Because they are useful, they get stripped, chopped down, and used up before their time. I spent centuries
+15:34
+15 minutes, 34 seconds
+trying to be completely useless. And that's the only reason I survived to grow this magnificent. As the Dwangza
+15:41
+15 minutes, 41 seconds
+puts it, everyone knows the use of the useful, but no one knows the use of the useless. When the philosopher Douging
+15:49
+15 minutes, 49 seconds
+visited Alibaba's headquarters recently and asked employees, what is useful and useless in the age of AI? And his
+15:56
+15 minutes, 56 seconds
+conclusion was simple. Let machines be more like machines and let people be more like people. Usefulness is just how other people measure you and use you up.
+16:05
+16 minutes, 5 seconds
+If machines take over being useful, that doesn't make us worthless. It sets us free to be like that oak tree. What does
+16:13
+16 minutes, 13 seconds
+that look like in the real world? Think of another story from the drunks that our node sites. Cook Ding, who carves up an ox with such rhythm and grace that
+16:21
+16 minutes, 21 seconds
+his blade never dulls. Not just because of technical efficiency, but because he's cultivating the way dao and
+16:28
+16 minutes, 28 seconds
+nourishing his own life through the act itself. A smart knife could replicate the chopped meat. Sure, but only if you
+16:35
+16 minutes, 35 seconds
+think the meat is the point. You can often see this philosophy alive every morning right here in China. If I walk through a park here in Chongqing, where
+16:43
+16 minutes, 43 seconds
+I live at 7:30 in the morning, I'll occasionally pass retirees carrying long foam brushes dipped in buckets of plain water writing gorgeous calligraphy
+16:52
+16 minutes, 52 seconds
+across the hot stone pavement. Within 5 minutes, the water evaporates in the sun and the characters vanish completely.
+16:59
+16 minutes, 59 seconds
+Zero economic output, nothing to sell, nothing to monetize, nothing even to frame on a wall. The entire value is in what the act of writing does to the
+17:08
+17 minutes, 8 seconds
+person holding the brush. For thousands of years, the ancient Chinese scholar/gentleman cultivated arts like the zithther, go, calligraphy, and
+17:16
+17 minutes, 16 seconds
+painting. Pursuits designed to nourish a human life rather than produce a commodity. Back then, that kind of life required a society of laborers carrying
+17:25
+17 minutes, 25 seconds
+the elites on their backs. Today, for the first time in human history, AI and robotics could be those backs for everyone if we're wise enough to stop
+17:33
+17 minutes, 33 seconds
+asking people, "What do you produce?" and start asking, "What do you love doing?" Now, zooming back out, why does
+Chapter 8: Cultivating a new perspective
+17:40
+17 minutes, 40 seconds
+stepping outside the western framework matter so much right now? As Arno points out in the end of his piece, any farmer knows that if you plant a monoculture,
+17:48
+17 minutes, 48 seconds
+just one single crop across every field, a single blight can wipe out an entire harvest. Right now, the global conversation around AI is an
+17:57
+17 minutes, 57 seconds
+intellectual monoculture. What if the Chinese tradition is right and while the West is busy building higher walls between humans and machines, AI is
+18:05
+18 minutes, 5 seconds
+quietly emptying the space between human beings where our humanity actually lives? Or what if the Western belief in intrinsic dignity of the solo individual
+18:14
+18 minutes, 14 seconds
+turns out to be an essential shield for the lonely and forgotten? Neither culture has a monopoly on the sky, which is why climbing out of our own well to
+18:22
+18 minutes, 22 seconds
+look at it from someone else's is so vital. I really only scratched the surface of Arno's essay today. If you
+18:31
+18 minutes, 31 seconds
+want to read the full piece with all the original Chinese citations, historical links, and nuances, I'm putting the link to Arno Betron's Substack right down in
+18:40
+18 minutes, 40 seconds
+the description and in the pinned comment. Honestly, if you care about geopolitics, Chinese history, or how the world looks outside the standard Western
+18:48
+18 minutes, 48 seconds
+media bubble, our known Substack is one of the sharpest, most wellressearched reads on the internet right now. Go check it out and let me know in the
+18:56
+18 minutes, 56 seconds
+comments which path you think we're actually heading down when AI takes over the useful work. Do we end up like the
+19:03
+19 minutes, 3 seconds
+people of Marionthal who lost their jobs, stopped wearing watches, and drifted into a numb paralysis because they believed their only value was their economic output?
+19:14
+19 minutes, 14 seconds
+Or do we figure out how to live like Cook Ding and those retirees in the park, letting the machines handle the output, while we pour ourselves into the
+19:23
+19 minutes, 23 seconds
+craft, the rhythm, and the joy of doing things simply for what they do to us inside. Let me know what you think, and I'll see you guys in the next one.
+19:32
+19 minutes, 32 seconds
+Peace.
+
